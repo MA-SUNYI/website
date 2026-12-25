@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Security Benefit Calculator | Estimate Monthly Retirement Pay</title>
+<meta name="description" content="Estimate your monthly Social Security retirement benefit using 2026 bend points, average indexed earnings and claiming age from 62 to 70.">
+<link rel="canonical" href="https://www.xiake.icu/social-security-benefit-calculator.html">
+<meta name="keywords" content="social security benefit calculator, social security retirement calculator, estimated social security benefit, claiming age 62 vs 67, PIA calculator, AIME calculator">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+input,select{width:100%;padding:12px;border:1px solid #dde0e7;border-radius:8px;font-size:16px;box-sizing:border-box;}
+button{padding:13px 22px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:16px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+.result-text{font-size:18px;font-weight:600;color:#2563eb;margin-top:16px;line-height:2;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-weight:400;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Social Security Retirement Benefit Calculator","description":"Estimate monthly Social Security retirement benefits from indexed earnings and claiming age using 2026 PIA bend points, early reduction and delayed credits.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://www.xiake.icu/social-security-benefit-calculator.html"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is my full retirement age (FRA)?","acceptedAnswer":{"@type":"Answer","text":"Full retirement age is the age at which you can claim an unreduced retirement benefit based on your primary insurance amount. For anyone born in 1960 or later it is 67. People born in 1943 through 1954 have an FRA of 66, and those born from 1955 through 1959 have an FRA between 66 years and 2 months and 66 years and 11 months, rising two months per birth year. You can file as early as 62, but the payment is permanently reduced."}},{"@type":"Question","name":"How much does claiming at 62 reduce my Social Security benefit?","acceptedAnswer":{"@type":"Answer","text":"For a worker whose full retirement age is 67, claiming at 62 is 60 months early. The reduction is 5/9 of one percent per month for the first 36 months, or 20 percent, and 5/12 of one percent per month for the remaining 24 months, or another 10 percent. The total reduction is 30 percent, so a $2,000 primary insurance amount becomes about $1,400 per month. The reduction is permanent, apart from later cost-of-living adjustments."}},{"@type":"Question","name":"Do delayed retirement credits really add 8 percent per year?","acceptedAnswer":{"@type":"Answer","text":"Yes, for workers born in 1960 or later, each month you delay past full retirement age up to age 70 adds 2/3 of one percent to your benefit, which works out to 8 percent per full year. Four years of delay therefore raises the monthly payment by 32 percent. Credits stop accumulating at 70, so filing after 70 does not increase the monthly amount. Workers born before 1960 receive a slightly smaller annual credit rate."}},{"@type":"Question","name":"What is AIME and how is it different from my current salary?","acceptedAnswer":{"@type":"Answer","text":"Average indexed monthly earnings, or AIME, is the average of your highest 35 years of earnings after each year is adjusted upward for wage inflation up to age 60, divided by 12. It is not simply your final salary or your career average in nominal dollars. Years with zero earnings count as zeros if you have fewer than 35 working years, which is why a single low-earning year can drag the average down. This calculator asks for an indexed annual earnings figure as a practical proxy for AIME."}},{"@type":"Question","name":"Are Social Security retirement benefits taxable?","acceptedAnswer":{"@type":"Answer","text":"They can be. Federal income tax may apply to up to 85 percent of your benefits depending on your combined income, defined as adjusted gross income plus nontaxable interest plus half of your Social Security benefit. For single filers, taxation begins at $25,000 of combined income and reaches the 85 percent tier at $34,000; for married couples filing jointly the thresholds are $32,000 and $44,000. Roughly a dozen states also tax benefits, while many do not."}}]}
+</script>
+<meta property="og:title" content="Social Security Benefit Calculator | Estimate Monthly Retirement Pay">
+<meta property="og:description" content="Estimate your monthly Social Security retirement benefit using 2026 bend points, average indexed earnings and claiming age from 62 to 70.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/social-security-benefit-calculator.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Social Security Benefit Calculator | Estimate Monthly Retirement Pay">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Estimate your monthly Social Security retirement benefit using 2026 bend points, average indexed earnings and claiming age from 62 to 70.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./retirement-calculator.html">Retirement Calculator</a>
+    <a href="./tax-refund-calculator.html">Tax Refund Calculator</a>
+    <a href="./inflation-calculator.html">Inflation Calculator</a>
+</div>
+
+<h1>Social Security Retirement Benefit Calculator</h1>
+<p>Social Security is one of the largest sources of retirement income for American workers, yet the amount you receive depends on a formula that most people never see. This calculator applies the official 2026 progressive benefit formula to your indexed career earnings, then adjusts the result for the age at which you claim. It also shows your estimated monthly payment at ages 62, 65, 67 and 70 side by side so you can see the trade-off between claiming early and waiting.</p>
+<p>The calculation uses the 2026 primary insurance amount bend points of $1,286 and $7,749 published by the Social Security Administration, and assumes a full retirement age of 67 with an 8 percent delayed retirement credit, which applies to anyone born in 1960 or later. Everything runs locally in your browser; no earnings figures leave your device.</p>
+<div class="ad-box"></div>
+<div class="tool-card">
+    <div class="input-row">
+        <div class="field"><label for="earn">Average indexed annual earnings ($)</label>
+            <input type="number" id="earn" value="72000" min="0" step="1000" placeholder="Enter earnings">
+        </div>
+        <div class="field"><label for="age">Claiming age (62 to 70)</label>
+            <select id="age">
+                <option value="62">62</option><option value="63">63</option>
+                <option value="64">64</option><option value="65">65</option>
+                <option value="66">66</option><option value="67" selected>67 (FRA)</option>
+                <option value="68">68</option><option value="69">69</option>
+                <option value="70">70</option>
+            </select>
+        </div>
+        <div class="field"><label for="endAge">Plan until age (lifetime compare)</label>
+            <select id="endAge">
+                <option value="75">75</option><option value="80">80</option>
+                <option value="85" selected>85</option><option value="90">90</option>
+                <option value="95">95</option><option value="100">100</option>
+            </select>
+        </div>
+    </div>
+    <div class="input-row"><button id="calcBtn">Estimate My Benefit</button></div>
+    <div class="result-text" id="resOut">Result:</div>
+    <table id="resTbl"></table>
+    <p class="note">For workers born in 1960 or later, full retirement age is 67. This simplified estimator does not include spousal or survivor benefits, the Windfall Elimination Provision, Government Pension Offset, the retirement earnings test, or taxation of benefits.</p>
+</div>
+
+<h2>How the Benefit Is Calculated</h2>
+<p>Social Security first builds your average indexed monthly earnings, abbreviated AIME. Your covered earnings from each working year are indexed to reflect the growth in national wages between that year and the year you turn 60, so early-career pay is scaled up toward today's wage level. The software then picks your 35 highest indexed annual earnings, adds them together and divides by 420 months. If you worked fewer than 35 years, zero-filled years are included in the average.</p>
+<p>Next, the primary insurance amount, or PIA, is computed from the AIME with a progressive formula that replaces a larger share of lower earnings. For someone first eligible in 2026, the formula is 90 percent of the first $1,286 of AIME, plus 32 percent of AIME between $1,286 and $7,749, plus 15 percent of AIME above $7,749, rounded down to the nearest ten cents. The bend points change every year with average wages, so the same earnings record produces a higher PIA in a later eligibility year.</p>
+<table>
+<tr><th>2026 PIA slice</th><th>AIME range</th><th>Factor</th><th>Example at $6,000 AIME</th></tr>
+<tr><td>First slice</td><td>$0 to $1,286</td><td>90%</td><td>$1,157.40</td></tr>
+<tr><td>Second slice</td><td>$1,286 to $7,749</td><td>32%</td><td>$1,508.48</td></tr>
+<tr><td>Third slice</td><td>Above $7,749</td><td>15%</td><td>$0.00</td></tr>
+<tr><td><strong>Primary insurance amount</strong></td><td></td><td></td><td><strong>$2,665.80</strong></td></tr>
+</table>
+<p>The unrounded sum is $2,665.88, but SSA rounds the PIA down to the next lower multiple of ten cents, giving $2,665.80. That PIA is the monthly benefit you would receive if you filed at your full retirement age. Claiming earlier reduces it; claiming later increases it. Cost-of-living adjustments are then applied each year after you become eligible for benefits, which is why your actual check in a future year may be higher than the figure calculated in today's dollars.</p>
+
+<h2>Worked Example: Claiming at 67 vs 62 vs 70</h2>
+<p>Take a worker born in 1985 with indexed career earnings averaging $72,000 per year, giving an AIME of $6,000. Using the 2026 bend points, the first $1,286 contributes $1,157.40 and the remaining $4,714 contributes $1,508.48, for a PIA of $2,665.80 at full retirement age 67 after the ten-cent rounding rule. Filing at exactly 62 means 60 months early, a 30 percent reduction, producing about $1,866.06 per month. Waiting until 70 adds 36 months of delayed credits at 2/3 of one percent per month, or 24 percent, raising the monthly benefit to about $3,305.59.</p>
+<p>The gap between 62 and 70 is therefore roughly $1,440 per month, or more than $17,000 per year, in today's dollars. Claiming at 62 gives you eight additional years of payments, so the break-even point matters. In this example the cumulative total from claiming at 62 catches up to the age-70 strategy around age 78 or 79, before accounting for cost-of-living adjustments, taxes or investment returns on the earlier money. If you expect a longer lifespan or want a larger surviving-spouse benefit for a partner, delaying often makes sense; if you need income now or have health concerns, early claiming can be rational.</p>
+
+<h2>What the Earnings Cap and 35-Year Rule Mean</h2>
+<p>Social Security payroll tax applies only up to an annual wage base, $184,500 in 2026, and earnings above that cap neither incur the 12.4 percent OASDI tax nor increase your AIME. Because the benefit formula replaces 90 percent of the lowest slice of AIME and only 15 percent of the top slice, extra earnings deliver a much smaller return for high earners than for lower earners.</p>
+<p>The 35-year rule cuts both ways. A worker with 35 steady years of indexed earnings gets a clean average, while someone with a decade of low or zero earnings will see those zero years diluting the total. Working even one or two additional years at a decent salary can replace a low early year and raise the lifetime monthly benefit, which is worth checking before you decide exactly when to stop working. Your official my Social Security statement lists your recorded earnings and gives a more exact projection than any simplified estimator.</p>
+
+<h2>Factors This Calculator Leaves Out</h2>
+<p>Real claims involve rules that cannot be captured in a single earnings figure. Spousal benefits can pay up to 50 percent of a worker's PIA at full retirement age, and surviving spouses can receive up to 100 percent of the deceased worker's benefit, so the lower-earning partner's claiming age deserves separate analysis. Government pensions from jobs not covered by Social Security may trigger the Windfall Elimination Provision or Government Pension Offset, reducing the payment substantially.</p>
+<p>If you work while receiving benefits before full retirement age, the retirement earnings test can temporarily withhold part of your checks, though withheld amounts are credited back when you reach FRA. Benefits may also be subject to federal income tax and, in some states, state income tax. Finally, the SSA calculates reductions and delayed credits month by month; this tool uses whole years for clarity, so use the official SSA calculators for a final decision.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>What is my full retirement age (FRA)?</h3>
+<p>Full retirement age is the age at which you can claim an unreduced retirement benefit based on your primary insurance amount. For anyone born in 1960 or later it is 67. People born in 1943 through 1954 have an FRA of 66, and those born from 1955 through 1959 have an FRA between 66 years and 2 months and 66 years and 11 months, rising two months per birth year. You can file as early as 62, but the payment is permanently reduced.</p>
+<h3>How much does claiming at 62 reduce my Social Security benefit?</h3>
+<p>For a worker whose full retirement age is 67, claiming at 62 is 60 months early. The reduction is 5/9 of one percent per month for the first 36 months, or 20 percent, and 5/12 of one percent per month for the remaining 24 months, or another 10 percent. The total reduction is 30 percent, so a $2,000 primary insurance amount becomes about $1,400 per month. The reduction is permanent, apart from later cost-of-living adjustments.</p>
+<h3>Do delayed retirement credits really add 8 percent per year?</h3>
+<p>Yes, for workers born in 1960 or later, each month you delay past full retirement age up to age 70 adds 2/3 of one percent to your benefit, which works out to 8 percent per full year. Four years of delay therefore raises the monthly payment by 32 percent. Credits stop accumulating at 70, so filing after 70 does not increase the monthly amount. Workers born before 1960 receive a slightly smaller annual credit rate.</p>
+<h3>What is AIME and how is it different from my current salary?</h3>
+<p>Average indexed monthly earnings, or AIME, is the average of your highest 35 years of earnings after each year is adjusted upward for wage inflation up to age 60, divided by 12. It is not simply your final salary or your career average in nominal dollars. Years with zero earnings count as zeros if you have fewer than 35 working years, which is why a single low-earning year can drag the average down. This calculator asks for an indexed annual earnings figure as a practical proxy for AIME.</p>
+<h3>Are Social Security retirement benefits taxable?</h3>
+<p>They can be. Federal income tax may apply to up to 85 percent of your benefits depending on your combined income, defined as adjusted gross income plus nontaxable interest plus half of your Social Security benefit. For single filers, taxation begins at $25,000 of combined income and reaches the 85 percent tier at $34,000; for married couples filing jointly the thresholds are $32,000 and $44,000. Roughly a dozen states also tax benefits, while many do not.</p>
+
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+var B1=1286, B2=7749;
+
+function money(n){ return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+
+function pia(aime){
+  var raw = 0.90*Math.min(aime,B1)
+          + 0.32*Math.min(Math.max(0,aime-B1),B2-B1)
+          + 0.15*Math.max(0,aime-B2);
+  return Math.floor(raw*10 + 1e-6)/10;
+}
+
+function benefit(p, claimAge, fra){
+  var months = Math.round((claimAge-fra)*12);
+  if(months<0){
+    var m1=Math.min(36,-months), m2=Math.max(0,-months-36);
+    var cut = m1*(5/900) + m2*(5/1200);
+    return {amount:p*(1-cut), pct:-cut*100};
+  }
+  var inc = months*(2/300);
+  return {amount:p*(1+inc), pct:inc*100};
+}
+
+document.getElementById('calcBtn').onclick=function(){
+  var earn=parseFloat(document.getElementById('earn').value);
+  var age=parseFloat(document.getElementById('age').value);
+  var endAge=parseFloat(document.getElementById('endAge').value);
+  if(isNaN(earn)||earn<0){
+    document.getElementById('resOut').textContent='Enter a valid non-negative earnings figure';
+    document.getElementById('resTbl').innerHTML='';
+    return;
+  }
+  var fra = 67;
+  var aime = earn/12;
+  var p = pia(aime);
+  var chosen = benefit(p, age, fra);
+  var chosenTotal = chosen.amount * 12 * Math.max(0, endAge - age);
+
+  document.getElementById('resOut').innerHTML =
+    'Estimated monthly benefit at age '+age+': <span style="color:#0f9d58;font-size:22px">'+money(chosen.amount)+'</span>'
+    +'<br style="font-weight:400;font-size:14px;color:#555">'
+    +'<span style="font-weight:400;font-size:14px;color:#555">AIME '+money(aime)
+    +' &middot; PIA at FRA ('+fra+') '+money(p)
+    +' &middot; Adjustment '+(chosen.pct>=0?'+':'')+chosen.pct.toFixed(1)+'%'
+    +' &middot; Total to age '+endAge+' '+money(chosenTotal)+'</span>';
+
+  var ages=[62,65,67,70], rows='<tr><th>Claiming age</th><th>Adjustment vs PIA</th><th>Monthly benefit</th><th>Total to age '+endAge+'</th></tr>';
+  for(var i=0;i<ages.length;i++){
+    var b=benefit(p,ages[i],fra);
+    var total = b.amount * 12 * Math.max(0, endAge-ages[i]);
+    rows+='<tr'+(ages[i]===age?' style="background:#fff8e1;font-weight:600"':'')
+      +'><td>'+ages[i]+(ages[i]===fra?' (FRA)':'')+'</td><td>'
+      +(b.pct>=0?'+':'')+b.pct.toFixed(1)+'%</td><td>'+money(b.amount)+'</td><td>'+money(total)+'</td></tr>';
+  }
+  document.getElementById('resTbl').innerHTML=rows;
+};
+document.getElementById('calcBtn').click();
+</script>
+<div class="ad-box" style="margin-top:42px;"></div><script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>
