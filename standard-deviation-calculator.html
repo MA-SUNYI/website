@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Standard Deviation Calculator | Sample & Population SD</title>
+<meta name="description" content="Calculate sample and population standard deviation, variance, mean and standard error from any list of numbers, with step-by-step formulas and examples.">
+<link rel="canonical" href="https://www.xiake.icu/standard-deviation-calculator.html">
+<meta name="keywords" content="standard deviation calculator, sample standard deviation, population standard deviation, variance calculator, standard error calculator, mean and standard deviation">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+input,select,textarea{width:100%;padding:12px;border:1px solid #dde0e7;border-radius:8px;font-size:16px;box-sizing:border-box;}
+textarea{min-height:90px;resize:vertical;font-family:ui-monospace,SFMono-Regular,monospace;}
+button{padding:13px 22px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:16px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+.result-text{font-size:18px;font-weight:600;color:#2563eb;margin-top:16px;line-height:2;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-weight:400;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+.frac{color:#0f9d58;font-weight:600;}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Standard Deviation Calculator", "description": "Compute sample and population standard deviation, variance, mean, standard error, range and coefficient of variation from any list of numbers.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://www.xiake.icu/standard-deviation-calculator.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I use sample or population standard deviation?", "acceptedAnswer": {"@type": "Answer", "text": "Use population standard deviation when your list contains every member of the group you are describing, such as all 30 students in one class or every order in a finished quarter. Use sample standard deviation when the numbers are a subset used to estimate a larger group or an ongoing process, such as 50 sampled packages or 20 days of traffic. The sample formula divides by n - 1 to correct for the downward bias of estimating spread from a subset."}}, {"@type": "Question", "name": "What does a standard deviation of 0 mean?", "acceptedAnswer": {"@type": "Answer", "text": "Every number in the data set is identical. If ten invoices are all exactly $50, the mean is $50, each deviation is 0, and both sample and population standard deviations are 0. In real measurements an exact zero can also indicate that values were rounded heavily, copied, or recorded with too little precision, so it is worth checking the raw data before celebrating perfect consistency."}}, {"@type": "Question", "name": "Why do we square the deviations instead of averaging them?", "acceptedAnswer": {"@type": "Answer", "text": "Positive and negative deviations around the mean always sum to zero, so a plain average of deviations would always report zero spread regardless of the data. Squaring makes every term positive and gives extra weight to large departures. Taking the square root at the end converts the variance back into the original units; the mean absolute deviation is a valid alternative but is harder to use in further statistical formulas."}}, {"@type": "Question", "name": "Can standard deviation be negative or larger than the mean?", "acceptedAnswer": {"@type": "Answer", "text": "Standard deviation can never be negative because it is the square root of a sum of squares. It can easily be larger than the mean, especially when values include negatives or vary widely: daily returns of +20%, -30% and +10% have a mean near 0% but a clearly positive standard deviation. When the mean is close to zero, the coefficient of variation becomes misleading and should not be used alone."}}, {"@type": "Question", "name": "How does standard deviation relate to a 95% confidence interval?", "acceptedAnswer": {"@type": "Answer", "text": "For independent, roughly normal data, the standard error of the mean is s / sqrt(n), and an approximate 95% confidence interval is mean +/- 1.96 x standard error. For the example data 2, 4, 4, 4, 5, 5, 7, 9, s is about 2.138 and n is 8, giving a standard error of 0.756 and an interval of roughly 3.52 to 6.48. For small samples with unknown population variance, replace 1.96 with a t-distribution value such as 2.365 for 7 degrees of freedom."}}]}
+</script>
+<meta property="og:title" content="Standard Deviation Calculator | Sample & Population SD">
+<meta property="og:description" content="Calculate sample and population standard deviation, variance, mean and standard error from any list of numbers, with step-by-step formulas and examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/standard-deviation-calculator.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Standard Deviation Calculator | Sample & Population SD">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Calculate sample and population standard deviation, variance, mean and standard error from any list of numbers, with step-by-step formulas and examples.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./median-average-calculator.html">Median & Average Calculator</a>
+    <a href="./square-root-calculator.html">Square Root Calculator</a>
+    <a href="./lcm-calculator.html">LCM Calculator</a>
+    <a href="./percentage-calculator.html">Percentage Calculator</a>
+</div>
+
+<h1>Standard Deviation Calculator</h1>
+<p>Paste any list of numbers — separated by commas, spaces or line breaks — to get both sample and population standard deviation, variance, the mean, standard error of the mean, range and coefficient of variation in one pass. For small data sets the tool also prints each value's deviation and squared deviation so you can follow the arithmetic step by step.</p>
+<p>Standard deviation is the foundation of quality control, scientific error bars, test-score analysis and financial volatility. This calculator runs entirely in your browser, accepts negative and decimal values, and lets you choose how many decimal places to display.</p>
+<div class="ad-box"></div>
+<div class="tool-card">
+    <div class="input-row">
+        <div class="field" style="flex:1 1 100%;"><label for="nums">Enter numbers (comma, space or line separated)</label>
+            <textarea id="nums" placeholder="e.g. 2, 4, 4, 4, 5, 5, 7, 9">2, 4, 4, 4, 5, 5, 7, 9</textarea>
+        </div>
+    </div>
+    <div class="input-row">
+        <div class="field"><label for="mode">Data type</label>
+            <select id="mode">
+                <option value="both" selected>Sample and population (both)</option>
+                <option value="sample">Sample standard deviation (n - 1)</option>
+                <option value="population">Population standard deviation (N)</option>
+            </select>
+        </div>
+        <div class="field"><label for="prec">Decimal places</label>
+            <select id="prec">
+                <option value="2" selected>2 decimal places</option>
+                <option value="3">3 decimal places</option>
+                <option value="4">4 decimal places</option>
+                <option value="6">6 decimal places</option>
+            </select>
+        </div>
+    </div>
+    <div class="input-row"><button id="calcBtn">Calculate</button></div>
+    <div class="result-text" id="resOut">Result:</div>
+    <table id="resTbl"></table>
+    <p class="note">Use population SD when your numbers are the entire group of interest; use sample SD when they are a subset used to estimate a larger population or ongoing process.</p>
+</div>
+<h2>What Standard Deviation Actually Measures</h2>
+<p>Standard deviation quantifies how widely numbers are spread around their average. A small standard deviation means the values cluster tightly near the mean; a large one means they are scattered. Because it is the square root of the variance, standard deviation is expressed in the same units as the original data — dollars, points, milliseconds or percent — which makes it far easier to interpret than variance.</p>
+<p>Two datasets can share the same mean yet have completely different spreads. A class where every student scores 80 has a mean of 80 and a standard deviation of 0. A class with scores of 40, 60, 80, 100 and 120 also averages 80, but its spread is large. Reporting only the average hides that difference, which is why scientific papers, quality-control charts and financial reports pair the mean with a standard deviation.</p>
+
+<h2>Population vs Sample Standard Deviation</h2>
+<p>The correct formula depends on what your numbers represent. Use <strong>population standard deviation (σ)</strong> when you have measured every member of the group you care about: all 25 students in a specific classroom, every transaction in a closed quarter, or all 30 days of a completed month. Divide the sum of squared deviations by N, the total count.</p>
+<p>Use <strong>sample standard deviation (s)</strong> when your numbers are a subset drawn from a larger group or an ongoing process: 100 sampled shipments out of thousands, or 20 days of daily website traffic used to estimate future traffic. Divide by n &minus; 1 instead of n. This adjustment is called Bessel's correction; it compensates for the fact that a sample tends to sit closer to its own mean than to the true population mean, so dividing by n would systematically underestimate the spread.</p>
+<p>The difference shrinks as the sample grows. With 5 values the sample standard deviation is about 11.8 percent larger than the population value; with 100 values the gap is only about 0.5 percent. If you are unsure which to report, sample standard deviation is the conventional default in statistics and spreadsheet software such as Excel's STDEV.S.</p>
+
+<h2>The Formulas Step by Step</h2>
+<ul>
+<li><strong>Step 1:</strong> Find the mean: x̄ = (&Sigma;x) / n</li>
+<li><strong>Step 2:</strong> Subtract the mean from each value to get its deviation: (x<sub>i</sub> &minus; x̄)</li>
+<li><strong>Step 3:</strong> Square each deviation and add them all: SS = &Sigma;(x<sub>i</sub> &minus; x̄)&sup2;</li>
+<li><strong>Step 4:</strong> Divide by N for population variance &sigma;&sup2; = SS / N, or by n &minus; 1 for sample variance s&sup2; = SS / (n &minus; 1)</li>
+<li><strong>Step 5:</strong> Take the square root: &sigma; = &radic;&sigma;&sup2; or s = &radic;s&sup2;</li>
+</ul>
+<p>Squaring matters because positive and negative deviations would otherwise cancel out to zero. Taking the square root at the end brings the answer back into the original unit of measurement.</p>
+
+<h2>Worked Example: Eight Numbers by Hand</h2>
+<p>Take the data set 2, 4, 4, 4, 5, 5, 7, 9. The sum is 40 and there are 8 values, so the mean is 5. The deviations from 5 are &minus;3, &minus;1, &minus;1, &minus;1, 0, 0, 2 and 4. Squaring them gives 9, 1, 1, 1, 0, 0, 4 and 16, for a sum of squared deviations of 32.</p>
+<p>If these 8 numbers are the entire population, divide 32 by 8 to get a variance of 4, so the population standard deviation is exactly 2. If they are a sample from a larger process, divide 32 by 7 to get a variance of about 4.5714, giving a sample standard deviation of about 2.1381. The standard error of the mean is 2.1381 &divide; &radic;8, roughly 0.7559, and the approximate 95 percent confidence interval is 5 &plusmn; 1.48, or 3.52 to 6.48.</p>
+
+<h2>Reading Standard Deviation in Context</h2>
+<p>For data that follow an approximately bell-shaped normal distribution, about 68 percent of observations fall within one standard deviation of the mean, 95 percent within two, and 99.7 percent within three. A quality-control team tracking bolt diameters can flag any bolt more than three standard deviations from the average as a likely defect. In finance, the standard deviation of monthly returns is used as a simple measure of volatility, while the coefficient of variation — standard deviation divided by the mean — lets you compare spread across datasets with very different scales.</p>
+<p>Standard deviation is sensitive to outliers because large deviations get squared. One extreme value in a small dataset can inflate the result dramatically. For skewed data such as household income or wait times, the interquartile range or median absolute deviation often gives a sturdier picture of typical spread, so it is worth inspecting the raw values before acting on the standard deviation alone.</p>
+
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><strong>Using the wrong denominator.</strong> Dividing a sample by n instead of n &minus; 1 understates uncertainty; dividing a complete population by n &minus; 1 overstates it.</li>
+<li><strong>Rounding the mean too early.</strong> Carry the full mean into the deviation step, then round only the final variance and standard deviation.</li>
+<li><strong>Mixing inconsistent units.</strong> Do not feed 5% alongside 0.03 into the same list — convert every value to the same representation first.</li>
+<li><strong>Assuming a normal distribution without checking.</strong> The 68-95-99.7 rule does not apply to strongly skewed or bimodal data.</li>
+<li><strong>Using the normal 1.96 multiplier for tiny samples.</strong> With few observations and unknown population variance, a t-distribution critical value is more appropriate; for 8 values at 95 percent confidence it is about 2.365 rather than 1.96.</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>Should I use sample or population standard deviation?</h3>
+<p>Use population standard deviation when your list contains every member of the group you are describing, such as all 30 students in one class or every order in a finished quarter. Use sample standard deviation when the numbers are a subset used to estimate a larger group or an ongoing process, such as 50 sampled packages or 20 days of traffic. The sample formula divides by n - 1 to correct for the downward bias of estimating spread from a subset.</p>
+<h3>What does a standard deviation of 0 mean?</h3>
+<p>Every number in the data set is identical. If ten invoices are all exactly $50, the mean is $50, each deviation is 0, and both sample and population standard deviations are 0. In real measurements an exact zero can also indicate that values were rounded heavily, copied, or recorded with too little precision, so it is worth checking the raw data before celebrating perfect consistency.</p>
+<h3>Why do we square the deviations instead of averaging them?</h3>
+<p>Positive and negative deviations around the mean always sum to zero, so a plain average of deviations would always report zero spread regardless of the data. Squaring makes every term positive and gives extra weight to large departures. Taking the square root at the end converts the variance back into the original units; the mean absolute deviation is a valid alternative but is harder to use in further statistical formulas.</p>
+<h3>Can standard deviation be negative or larger than the mean?</h3>
+<p>Standard deviation can never be negative because it is the square root of a sum of squares. It can easily be larger than the mean, especially when values include negatives or vary widely: daily returns of +20%, -30% and +10% have a mean near 0% but a clearly positive standard deviation. When the mean is close to zero, the coefficient of variation becomes misleading and should not be used alone.</p>
+<h3>How does standard deviation relate to a 95% confidence interval?</h3>
+<p>For independent, roughly normal data, the standard error of the mean is s / sqrt(n), and an approximate 95% confidence interval is mean +/- 1.96 x standard error. For the example data 2, 4, 4, 4, 5, 5, 7, 9, s is about 2.138 and n is 8, giving a standard error of 0.756 and an interval of roughly 3.52 to 6.48. For small samples with unknown population variance, replace 1.96 with a t-distribution value such as 2.365 for 7 degrees of freedom.</p>
+
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+var numsEl=document.getElementById('nums'),
+    modeEl=document.getElementById('mode'),
+    precEl=document.getElementById('prec'),
+    calcBtn=document.getElementById('calcBtn'),
+    resOut=document.getElementById('resOut'),
+    resTbl=document.getElementById('resTbl');
+
+function fmt(n,d){
+  if(!isFinite(n)) return 'n/a';
+  var f=Math.pow(10,d);
+  return (Math.round(n*f)/f).toFixed(d);
+}
+
+calcBtn.onclick=function(){
+  var raw=numsEl.value.trim().split(/[\s,;]+/).filter(function(x){return x.length>0;});
+  var a=raw.map(Number);
+  if(a.length===0 || a.some(function(x){return !isFinite(x);})){
+    resOut.textContent='Enter at least one valid number separated by commas or spaces';
+    resTbl.innerHTML='';
+    return;
+  }
+  var n=a.length, d=parseInt(precEl.value,10), mode=modeEl.value;
+  var sum=a.reduce(function(p,c){return p+c;},0);
+  var mean=sum/n;
+  var sq=a.map(function(x){var dev=x-mean; return dev*dev;});
+  var ss=sq.reduce(function(p,c){return p+c;},0);
+  var popVar=ss/n;
+  var popSD=Math.sqrt(popVar);
+  var sampleVar=n>1 ? ss/(n-1) : NaN;
+  var sampleSD=Math.sqrt(sampleVar);
+  var sem=isFinite(sampleSD) ? sampleSD/Math.sqrt(n) : NaN;
+  var lo=Math.min.apply(null,a), hi=Math.max.apply(null,a);
+  var primary = (mode==='population') ? popSD : sampleSD;
+  var label = (mode==='population') ? 'Population SD (σ)' : 'Sample SD (s)';
+  if(!isFinite(primary)){
+    resOut.textContent='Enter at least 2 numbers for sample standard deviation';
+    resTbl.innerHTML='';
+    return;
+  }
+  resOut.innerHTML='<span style="color:#0f9d58;font-size:22px">'+label+' = '+fmt(primary,d)+'</span>';
+  var rows='<tr><th>Statistic</th><th>Value</th></tr>'
+    +'<tr><td>Count (n)</td><td>'+n+'</td></tr>'
+    +'<tr><td>Sum (Σx)</td><td>'+fmt(sum,d)+'</td></tr>'
+    +'<tr><td>Mean (x̄ / μ)</td><td>'+fmt(mean,d)+'</td></tr>'
+    +'<tr><td>Sum of squared deviations (SS)</td><td>'+fmt(ss,d)+'</td></tr>'
+    +'<tr><td>Sample variance (s², n - 1)</td><td>'+fmt(sampleVar,d)+'</td></tr>'
+    +'<tr><td>Sample standard deviation (s)</td><td>'+fmt(sampleSD,d)+'</td></tr>'
+    +'<tr><td>Population variance (σ², N)</td><td>'+fmt(popVar,d)+'</td></tr>'
+    +'<tr><td>Population standard deviation (σ)</td><td>'+fmt(popSD,d)+'</td></tr>'
+    +'<tr><td>Standard error of the mean (s / √n)</td><td>'+fmt(sem,d)+'</td></tr>'
+    +'<tr><td>95% CI (normal approx., mean ± 1.96 × SE)</td><td>'+fmt(mean-1.96*sem,d)+' to '+fmt(mean+1.96*sem,d)+'</td></tr>'
+    +'<tr><td>Range (max - min)</td><td>'+fmt(hi-lo,d)+'</td></tr>'
+    +'<tr><td>Coefficient of variation (s / mean)</td><td>'+(mean!==0?fmt(Math.abs(sampleSD/mean)*100,d)+'%':'n/a')+'</td></tr>';
+  if(n<=12){
+    rows+='</table><table><tr><th>Value (x)</th><th>Deviation (x - mean)</th><th>Squared deviation</th></tr>';
+    for(var i=0;i<n;i++){
+      rows+='<tr><td>'+fmt(a[i],d)+'</td><td>'+fmt(a[i]-mean,d)+'</td><td>'+fmt(sq[i],d)+'</td></tr>';
+    }
+  }
+  resTbl.innerHTML=rows;
+};
+calcBtn.click();
+</script>
+<script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>
