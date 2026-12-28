@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Markup Calculator | Selling Price, Profit and Gross Margin</title>
+<meta name="description" content="Calculate markup percentage, selling price, cost from retail price and gross margin in one place, with pricing examples and a markup-to-margin chart.">
+<link rel="canonical" href="https://www.xiake.icu/markup-calculator.html">
+<meta name="keywords" content="markup calculator, markup percentage calculator, margin vs markup, calculate selling price from cost, gross margin calculator, pricing calculator">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+input,select,textarea{width:100%;padding:12px;border:1px solid #dde0e7;border-radius:8px;font-size:16px;box-sizing:border-box;}
+button{padding:13px 22px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:16px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+.result-text{font-size:18px;font-weight:600;color:#2563eb;margin-top:16px;line-height:2;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-weight:400;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+.hl{color:#0f9d58;font-weight:600;}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Markup Calculator", "description": "Compute markup percentage, selling price, unit profit and gross margin from cost, price or a target margin, with a full conversion table.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://www.xiake.icu/markup-calculator.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between markup and gross margin?", "acceptedAnswer": {"@type": "Answer", "text": "Markup is profit expressed as a percentage of cost, while gross margin is profit expressed as a percentage of the selling price. If an item costs $50 and sells for $75, the profit is $25, so the markup is 25 divided by 50, or 50 percent, but the gross margin is 25 divided by 75, or 33.33 percent. Margin is always the smaller number for the same sale."}}, {"@type": "Question", "name": "How do I calculate a 30% markup on a $50 item?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the cost by 1 plus the markup rate: $50 times 1.30 equals $65.00. The dollar profit is $15.00, and the gross margin is 15 divided by 65, or 23.08 percent. Notice that a 30 percent markup does not produce a 30 percent margin, because the denominator changes from cost to selling price."}}, {"@type": "Question", "name": "What markup do I need to achieve a 40% gross margin?", "acceptedAnswer": {"@type": "Answer", "text": "Use markup = margin divided by (1 minus margin). For a 40 percent margin, 0.40 divided by 0.60 equals 0.6667, so you need a 66.67 percent markup on cost. On a $40 cost that means a $66.67 selling price with $26.67 of gross profit. A general rule: 50 percent margin requires 100 percent markup, and 25 percent margin requires 33.33 percent markup."}}, {"@type": "Question", "name": "Why is a 100% markup not a 100% profit margin?", "acceptedAnswer": {"@type": "Answer", "text": "A 100 percent markup means you add an amount equal to the cost. If a product costs $10 and sells for $20, your profit is $10, which is 100 percent of cost but only 50 percent of the $20 selling price. A 100 percent gross margin would require selling the item for an infinite price, because cost can never be zero in this formula."}}, {"@type": "Question", "name": "Should shipping and marketplace fees be included in the cost base?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for real pricing decisions you should use landed cost plus variable selling fees. If a $30 item costs $8 to ship and a marketplace takes 15 percent of the $55 sale price, your true cost before profit is roughly $36.25, not $30. Pricing from the bare wholesale cost overstates profit and can turn an apparently healthy 50 percent markup into a loss once fulfillment, payment processing and returns are counted."}}]}
+</script>
+<meta property="og:title" content="Markup Calculator | Selling Price, Profit and Gross Margin">
+<meta property="og:description" content="Calculate markup percentage, selling price, cost from retail price and gross margin in one place, with pricing examples and a markup-to-margin chart.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/markup-calculator.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Markup Calculator | Selling Price, Profit and Gross Margin">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Calculate markup percentage, selling price, cost from retail price and gross margin in one place, with pricing examples and a markup-to-margin chart.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./profit-margin-calculator.html">Profit Margin Calculator</a>
+    <a href="./percentage-calculator.html">Percentage Calculator</a>
+    <a href="./discount-calculator.html">Discount Calculator</a>
+    <a href="./unit-price-calculator.html">Unit Price Calculator</a>
+</div>
+
+<h1>Markup Percentage Calculator</h1>
+<p>Pricing a product or service is where a small percentage mistake turns into a real cash loss. The word "markup" is used casually in retail, restaurants, contracting and freelancing, yet it has a precise meaning: the percentage added on top of your cost to reach a selling price. Confusing markup with gross margin is one of the most common pricing errors, and it routinely leaves businesses underpriced.</p>
+<p>This calculator handles all three everyday pricing questions: what selling price a given cost and markup produce, what markup and margin result from a known cost and price, and what cost or markup you need to hit a target gross margin. It also shows profit per unit and the markup-to-margin conversion instantly, with no signup and no data leaving your browser.</p>
+<div class="ad-box"></div>
+<div class="tool-card">
+    <div class="input-row">
+        <div class="field"><label for="mode">What do you want to calculate?</label>
+            <select id="mode">
+                <option value="price">Cost + markup % → selling price</option>
+                <option value="markup">Cost + selling price → markup and margin</option>
+                <option value="targetMargin">Cost + target margin % → selling price and markup</option>
+                <option value="costFromPrice">Selling price + margin % → maximum cost</option>
+            </select>
+        </div>
+        <div class="field"><label for="val1">Cost per unit ($)</label>
+            <input type="number" id="val1" value="50" min="0" step="any" placeholder="0.00">
+        </div>
+        <div class="field"><label for="val2" id="lbl2">Markup percentage (%)</label>
+            <input type="number" id="val2" value="50" min="0" step="any" placeholder="0.00">
+        </div>
+        <div class="field"><label for="prec">Decimal places</label>
+            <select id="prec">
+                <option value="2" selected>2 decimal places</option>
+                <option value="0">Whole number</option>
+                <option value="1">1 decimal place</option>
+                <option value="3">3 decimal places</option>
+            </select>
+        </div>
+    </div>
+    <div class="input-row"><button id="calcBtn">Calculate</button></div>
+    <div class="result-text" id="resOut">Result:</div>
+    <table id="resTbl"></table>
+    <p class="note">Markup = profit &divide; cost, while gross margin = profit &divide; selling price. Include landed shipping and variable fees in cost for realistic pricing.</p>
+</div>
+<h2>Markup and Margin Formulas</h2>
+<p>Start with three quantities: cost (C), selling price (P) and gross profit (G = P &minus; C). Markup measures profit against what you paid; gross margin measures profit against what the customer paid. Because the denominators differ, the two percentages never match unless both are zero.</p>
+<ul>
+<li><strong>Gross profit:</strong> G = P &minus; C</li>
+<li><strong>Markup percentage:</strong> M = (P &minus; C) &divide; C &times; 100</li>
+<li><strong>Selling price from cost and markup:</strong> P = C &times; (1 + M)</li>
+<li><strong>Gross margin percentage:</strong> GM = (P &minus; C) &divide; P &times; 100</li>
+<li><strong>Selling price from cost and target margin:</strong> P = C &divide; (1 &minus; GM)</li>
+<li><strong>Markup needed for a target margin:</strong> M = GM &divide; (1 &minus; GM)</li>
+</ul>
+<p>The last formula explains why margins above 70 percent demand dramatic markups: a 75 percent margin needs a 300 percent markup, and an 80 percent margin needs a 400 percent markup. This is common in software, digital products and luxury goods, where marginal cost is low but the price is set by perceived value rather than by cost plus a fixed percentage.</p>
+
+<h2>Markup to Gross Margin Conversion Table</h2>
+<p>Keep this chart nearby when comparing supplier quotes, retail targets and financial reports. It assumes markup is calculated on cost and margin on selling price.</p>
+<table>
+<tr><th>Markup on cost</th><th>Gross margin</th><th>Profit on a $100 cost</th><th>Selling price</th></tr>
+<tr><td>10%</td><td>9.09%</td><td>$10.00</td><td>$110.00</td></tr>
+<tr><td>20%</td><td>16.67%</td><td>$20.00</td><td>$120.00</td></tr>
+<tr><td>25%</td><td>20.00%</td><td>$25.00</td><td>$125.00</td></tr>
+<tr><td>33.33%</td><td>25.00%</td><td>$33.33</td><td>$133.33</td></tr>
+<tr><td>50%</td><td>33.33%</td><td>$50.00</td><td>$150.00</td></tr>
+<tr><td>66.67%</td><td>40.00%</td><td>$66.67</td><td>$166.67</td></tr>
+<tr><td>75%</td><td>42.86%</td><td>$75.00</td><td>$175.00</td></tr>
+<tr><td>100%</td><td>50.00%</td><td>$100.00</td><td>$200.00</td></tr>
+<tr><td>150%</td><td>60.00%</td><td>$150.00</td><td>$250.00</td></tr>
+<tr><td>200%</td><td>66.67%</td><td>$200.00</td><td>$300.00</td></tr>
+<tr><td>300%</td><td>75.00%</td><td>$300.00</td><td>$400.00</td></tr>
+</table>
+
+<h2>Worked Pricing Examples</h2>
+<p>A boutique buys a lamp for $60 and applies a 75 percent markup. The selling price is 60 &times; 1.75 = $105, and the profit is $45. Gross margin is 45 &divide; 105 = 42.86 percent. If the store instead wants a 45 percent margin, the required markup is 0.45 &divide; 0.55 = 81.82 percent, giving a price of $109.09.</p>
+<p>Restaurants talk about food cost percentage, which is simply the complement of gross margin. A dish with $4 of ingredients priced at $16 has a 25 percent food cost and a 75 percent gross margin, corresponding to a 300 percent markup on ingredient cost. That high markup is not pure profit: labor, rent, utilities and waste still have to come out of the $12 gross profit.</p>
+<p>Freelancers work backward from a target income. If you need $8,000 per month and can deliver 40 billable hours, your floor is $200 per hour before taxes and expenses. Adding a 50 percent markup on a $120 internal cost baseline produces a $180 rate, so the baseline must be chosen carefully rather than treated as an arbitrary number.</p>
+
+<h2>Markup Versus Margin Across Industries</h2>
+<p>Grocery and big-box retail operate on thin markups, often 15 to 30 percent, because they turn inventory quickly and compete on price. Clothing and specialty retail commonly use 50 to 100 percent markups to cover rent, staffing, shrinkage and seasonal markdowns. Restaurants rely on 200 to 400 percent food markups, while consulting and digital services can command even higher markups because the cost of delivering one extra unit is mostly time.</p>
+<p>When you read an income statement, the gross margin figure is almost always margin on revenue, not markup on cost. Translating a stated margin into a markup before negotiating with a supplier prevents costly confusion: a buyer asking for "30 percent" may mean 30 percent off the retail price (a 42.86 percent markup on cost), which is very different from a 30 percent markup on cost (a 23.08 percent margin).</p>
+
+<h2>Hidden Costs That Distort Markup</h2>
+<p>The cost printed on a supplier invoice is rarely the full cost of a sale. freight, import duties, packaging, payment processing, marketplace commissions, returns, storage and warranty claims all reduce real profit. For example, an item with a $30 wholesale cost, $6 inbound shipping and a 15 percent marketplace fee on a $60 sale has a landed and fee-adjusted cost of $30 + $6 + $9 = $45. Selling at a 50 percent markup on $30 ($45) would actually break even, not earn 33 percent margin.</p>
+<p>Use fully loaded landed cost as the cost input whenever possible, and treat any platform commission that depends on the selling price as an iterative adjustment: compute a first price, subtract the percentage fee, then re-solve for the price that still delivers your target margin. You can also use the "Selling price + margin → maximum cost" mode above to check how much room you really have after a known fee.</p>
+
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><strong>Adding margin percent to cost.</strong> Adding 40 percent of cost gives a 28.57 percent margin, not 40 percent; divide cost by (1 &minus; 0.40) instead.</li>
+<li><strong>Ignoring variable fees.</strong> A 15 percent marketplace fee and a $5 shipping label can erase most of a modest markup.</li>
+<li><strong>Using one markup for every product.</strong> Slow-moving inventory, fragile goods and high-return categories need larger markups to cover their hidden costs.</li>
+<li><strong>Confusing markup with contribution margin.</strong> Contribution margin subtracts only variable costs, while gross margin also includes direct production costs; neither is markup on cost.</li>
+<li><strong>Rounding the percentage before the price.</strong> Apply the exact markup to the cost, then round the final selling price to a clean retail number such as $49.99 and recompute the true margin.</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>What is the difference between markup and gross margin?</h3>
+<p>Markup is profit expressed as a percentage of cost, while gross margin is profit expressed as a percentage of the selling price. If an item costs $50 and sells for $75, the profit is $25, so the markup is 25 divided by 50, or 50 percent, but the gross margin is 25 divided by 75, or 33.33 percent. Margin is always the smaller number for the same sale.</p>
+<h3>How do I calculate a 30% markup on a $50 item?</h3>
+<p>Multiply the cost by 1 plus the markup rate: $50 times 1.30 equals $65.00. The dollar profit is $15.00, and the gross margin is 15 divided by 65, or 23.08 percent. Notice that a 30 percent markup does not produce a 30 percent margin, because the denominator changes from cost to selling price.</p>
+<h3>What markup do I need to achieve a 40% gross margin?</h3>
+<p>Use markup = margin divided by (1 minus margin). For a 40 percent margin, 0.40 divided by 0.60 equals 0.6667, so you need a 66.67 percent markup on cost. On a $40 cost that means a $66.67 selling price with $26.67 of gross profit. A general rule: 50 percent margin requires 100 percent markup, and 25 percent margin requires 33.33 percent markup.</p>
+<h3>Why is a 100% markup not a 100% profit margin?</h3>
+<p>A 100 percent markup means you add an amount equal to the cost. If a product costs $10 and sells for $20, your profit is $10, which is 100 percent of cost but only 50 percent of the $20 selling price. A 100 percent gross margin would require selling the item for an infinite price, because cost can never be zero in this formula.</p>
+<h3>Should shipping and marketplace fees be included in the cost base?</h3>
+<p>Yes, for real pricing decisions you should use landed cost plus variable selling fees. If a $30 item costs $8 to ship and a marketplace takes 15 percent of the $55 sale price, your true cost before profit is roughly $36.25, not $30. Pricing from the bare wholesale cost overstates profit and can turn an apparently healthy 50 percent markup into a loss once fulfillment, payment processing and returns are counted.</p>
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+var val1El=document.getElementById('val1'),
+    val2El=document.getElementById('val2'),
+    lbl2=document.getElementById('lbl2'),
+    modeEl=document.getElementById('mode'),
+    precEl=document.getElementById('prec'),
+    calcBtn=document.getElementById('calcBtn'),
+    resOut=document.getElementById('resOut'),
+    resTbl=document.getElementById('resTbl');
+
+function fmt(n,d){
+  var f=Math.pow(10,d);
+  return (Math.round(n*f)/f).toFixed(d);
+}
+function pct(n,d){ return fmt(n*100,d)+'%'; }
+
+var labels={
+  price:'Markup percentage (%)',
+  markup:'Selling price ($)',
+  targetMargin:'Target gross margin (%)',
+  costFromPrice:'Target gross margin (%)'
+};
+function updateLabel(){
+  lbl2.textContent = labels[modeEl.value] || 'Percentage (%)';
+  val2El.value = (modeEl.value==='markup') ? '75' : (modeEl.value==='targetMargin' ? '40' : (modeEl.value==='costFromPrice' ? '40' : '50'));
+}
+modeEl.onchange=function(){ updateLabel(); calcBtn.click(); };
+
+calcBtn.onclick=function(){
+  var c=parseFloat(val1El.value), v2=parseFloat(val2El.value);
+  var mode=modeEl.value, d=parseInt(precEl.value,10);
+  if(isNaN(c)||c<0||isNaN(v2)||v2<0){
+    resOut.textContent='Enter valid non-negative numbers';
+    resTbl.innerHTML='';
+    return;
+  }
+  var price=0, cost=c, profit=0, markup=0, margin=0, ok=true, msg='';
+  if(mode==='price'){
+    markup=v2/100;
+    price=c*(1+markup);
+    profit=price-cost;
+    margin=price>0?profit/price:0;
+    msg=fmt(c,d)+' cost + '+fmt(v2,2)+'% markup = <span class="hl" style="font-size:22px">'+fmt(price,d)+'</span> selling price';
+  } else if(mode==='markup'){
+    price=v2;
+    if(price<c){ ok=false; }
+    profit=price-c;
+    markup=c>0?profit/c:0;
+    margin=price>0?profit/price:0;
+    msg=fmt(c,d)+' cost → '+fmt(price,d)+' price = <span class="hl" style="font-size:22px">'+pct(markup,d)+' markup</span> &nbsp;('+pct(margin,d)+' margin)';
+  } else if(mode==='targetMargin'){
+    margin=v2/100;
+    if(margin>=1){ ok=false; }
+    else {
+      price=c/(1-margin);
+      profit=price-c;
+      markup=c>0?profit/c:0;
+      msg=fmt(c,d)+' cost at '+fmt(v2,2)+'% margin = <span class="hl" style="font-size:22px">'+fmt(price,d)+'</span> price &nbsp;('+pct(markup,d)+' markup)';
+    }
+  } else {
+    margin=v2/100;
+    if(margin>=1){ ok=false; }
+    else {
+      price=c;
+      cost=price*(1-margin);
+      profit=price-cost;
+      markup=cost>0?profit/cost:0;
+      msg=fmt(c,d)+' price at '+fmt(v2,2)+'% margin = max cost <span class="hl" style="font-size:22px">'+fmt(cost,d)+'</span>';
+    }
+  }
+  if(!ok){
+    resOut.textContent=(mode==='markup')?'Selling price cannot be below cost':(mode==='targetMargin'||mode==='costFromPrice')?'Margin must be below 100%':'Enter valid numbers';
+    resTbl.innerHTML='';
+    return;
+  }
+  resOut.innerHTML=msg;
+  var rows='<tr><th>Metric</th><th>Value</th></tr>'
+    +'<tr><td>Unit cost</td><td>'+fmt(cost,Math.max(d,2))+'</td></tr>'
+    +'<tr><td>Selling price</td><td>'+fmt(price,Math.max(d,2))+'</td></tr>'
+    +'<tr><td>Gross profit per unit</td><td>'+fmt(profit,Math.max(d,2))+'</td></tr>'
+    +'<tr><td>Markup on cost</td><td>'+pct(markup,Math.max(d,2))+'</td></tr>'
+    +'<tr><td>Gross margin on price</td><td>'+pct(margin,Math.max(d,2))+'</td></tr>'
+    +'<tr><td>Cost share of price</td><td>'+pct(price>0?cost/price:0,Math.max(d,2))+'</td></tr>'
+    +'<tr><td>Profit on 100 units</td><td>'+fmt(profit*100,Math.max(d,2))+'</td></tr>';
+  resTbl.innerHTML=rows;
+};
+calcBtn.click();
+</script>
+<script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>
