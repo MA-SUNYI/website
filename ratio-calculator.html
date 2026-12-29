@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ratio Calculator | Simplify Ratios, Solve Proportions and Split Amounts</title>
+<meta name="description" content="Simplify ratios with GCD, solve A:B = C:D proportions, scale ratios and split a total in a given ratio, with worked examples and a reference chart.">
+<link rel="canonical" href="https://www.xiake.icu/ratio-calculator.html">
+<meta name="keywords" content="ratio calculator, simplify ratio calculator, proportion calculator, solve for x in proportion, scale ratio calculator, split amount in ratio, ratio to percentage">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+input,select,textarea{width:100%;padding:12px;border:1px solid #dde0e7;border-radius:8px;font-size:16px;box-sizing:border-box;}
+button{padding:13px 22px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:16px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+.result-text{font-size:18px;font-weight:600;color:#2563eb;margin-top:16px;line-height:2;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-weight:400;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+.hl{color:#0f9d58;font-weight:600;}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ratio Calculator", "description": "Simplify two- and three-part ratios by GCD, solve proportions, scale ratios and split a total amount proportionally, with step-by-step results.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://www.xiake.icu/ratio-calculator.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I simplify a ratio that contains decimals like 1.5 : 2.25?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply both terms by the smallest power of 10 that removes every decimal place. For 1.5 : 2.25, multiply by 100 to get 150 : 225, then divide both terms by their greatest common divisor, 75, to get 2 : 3. You can check the answer by dividing 1.5 by 2.25 and 2 by 3; both equal 0.6667. This tool applies the same scaling automatically before running Euclid's algorithm."}}, {"@type": "Question", "name": "What is the difference between a ratio and a proportion?", "acceptedAnswer": {"@type": "Answer", "text": "A ratio compares two quantities, such as 2 cups of concentrate to 3 cups of water, written 2 : 3. A proportion is a statement that two ratios are equal, such as 2 : 3 = 8 : 12. To check whether a proportion is true, cross-multiply: 2 times 12 equals 24 and 3 times 8 equals 24, so the two ratios match. If the cross-products differ, the ratios are not equivalent."}}, {"@type": "Question", "name": "How do I split $1,000 in a 2 : 3 ratio?", "acceptedAnswer": {"@type": "Answer", "text": "Add the ratio terms to find the total number of parts: 2 + 3 = 5 parts. Divide the total amount by the part count: $1,000 / 5 = $200 per part. Then multiply each term by $200, giving $400 and $600. The two shares add back to $1,000, and $400 / $600 reduces to 2 : 3. Use the Split a Total mode above for three or more terms, such as a 2 : 3 : 5 partnership split."}}, {"@type": "Question", "name": "Does the order of the numbers in a ratio matter?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, order defines which quantity is being compared to which. In a class with 12 boys and 18 girls, the boys-to-girls ratio is 12 : 18, or 2 : 3, while the girls-to-boys ratio is 18 : 12, or 3 : 2. Reversing the terms gives the reciprocal, not the same ratio. Always write the quantities in the exact order named in the question, and label each term so you do not accidentally swap them."}}, {"@type": "Question", "name": "Why do I have to convert to the same unit before making a ratio?", "acceptedAnswer": {"@type": "Answer", "text": "A ratio only compares quantities measured in the same unit. Comparing 50 cm to 2 m directly as 50 : 2 suggests a 25-fold difference, but converting 2 m to 200 cm gives the true ratio 50 : 200, or 1 : 4. Convert both quantities to the smaller unit first, then simplify. Also remember that adding the same number to both terms changes the ratio: 2 : 3 plus 1 to each side becomes 3 : 4, not 2 : 3."}}]}
+</script>
+<meta property="og:title" content="Ratio Calculator | Simplify Ratios, Solve Proportions and Split Amounts">
+<meta property="og:description" content="Simplify ratios with GCD, solve A:B = C:D proportions, scale ratios and split a total in a given ratio, with worked examples and a reference chart.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/ratio-calculator.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ratio Calculator | Simplify Ratios, Solve Proportions and Split Amounts">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Simplify ratios with GCD, solve A:B = C:D proportions, scale ratios and split a total in a given ratio, with worked examples and a reference chart.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./index.html">All Tools</a>
+    <a href="./aspect-ratio-calculator.html">Aspect Ratio Calculator</a>
+    <a href="./percentage-calculator.html">Percentage Calculator</a>
+    <a href="./lcm-calculator.html">LCM Calculator</a>
+    <a href="./decimal-to-fraction.html">Decimal to Fraction</a>
+</div>
+
+<h1>Ratio Calculator: Simplify, Scale and Solve Proportions</h1>
+<p>Ratios show up everywhere from recipes and concrete mixes to screen dimensions, map scales and business partnerships. A ratio tells you how much of one thing exists relative to another, but simplifying it by hand, finding a missing value in a proportion, or splitting a sum of money across several shares invites arithmetic slips. This ratio calculator handles all four common jobs in one place: simplifying two- or three-part ratios, solving A:B = C:D proportions, scaling a ratio by a factor, and dividing a total amount in a given ratio.</p>
+<p>Enter whole numbers or decimals, choose a mode and get the reduced whole-number ratio, decimal value, part-to-whole percentages and step-by-step arithmetic. Every calculation runs locally in your browser with no account, no upload and no rounding until the final display.</p>
+<div class="ad-box"></div>
+<div class="tool-card">
+    <div class="input-row">
+        <div class="field"><label for="mode">What do you want to do?</label>
+            <select id="mode">
+                <option value="simplify">Simplify a ratio (A:B or A:B:C)</option>
+                <option value="proportion">Solve a proportion (A:B = C:D)</option>
+                <option value="scale">Scale a ratio by a factor</option>
+                <option value="split">Split a total in a ratio</option>
+            </select>
+        </div>
+        <div class="field"><label for="a">First term (A)</label>
+            <input type="number" id="a" value="1920" step="any" placeholder="0">
+        </div>
+        <div class="field"><label for="b">Second term (B)</label>
+            <input type="number" id="b" value="1080" step="any" placeholder="0">
+        </div>
+        <div class="field"><label for="c" id="lblC">Third term (C, optional)</label>
+            <input type="number" id="c" value="" step="any" placeholder="Optional">
+        </div>
+    </div>
+    <div class="input-row">
+        <div class="field"><label for="d" id="lblD">Fourth term (D)</label>
+            <input type="number" id="d" value="" step="any" placeholder="For proportions">
+        </div>
+        <div class="field" id="unknownWrap"><label for="unknown">Find which term?</label>
+            <select id="unknown">
+                <option value="D">Solve for D</option>
+                <option value="C">Solve for C</option>
+                <option value="B">Solve for B</option>
+                <option value="A">Solve for A</option>
+            </select>
+        </div>
+        <div class="field" id="factorWrap"><label for="factor" id="lblFactor">Scale factor / Total amount</label>
+            <input type="number" id="factor" value="4" step="any">
+        </div>
+    </div>
+    <div class="input-row"><button id="calcBtn">Calculate</button></div>
+    <div class="result-text" id="resOut">Result:</div>
+    <table id="resTbl"></table>
+    <p class="note">Always convert both quantities to the same unit before forming a ratio. Decimals are scaled to integers before the greatest common divisor is computed, so 1.5 : 2.25 reduces cleanly to 2 : 3.</p>
+</div>
+
+<h2>What Is a Ratio?</h2>
+<p>A ratio compares two or more quantities by division and is written with a colon, such as 2 : 3 or 1 : 2 : 5. It says that for every 2 units of the first quantity there are 3 units of the second. Ratios are dimensionless when the units match, which means 200 grams to 300 grams reduces to the same 2 : 3 as 2 cups to 3 cups. Because a ratio describes a relationship rather than absolute amounts, 2 : 3, 4 : 6 and 20 : 30 all express the exact same comparison.</p>
+<p>Two distinct ideas often get mixed up. A <strong>part-to-part</strong> ratio compares one component against another, such as 2 cups of concentrate to 3 cups of water (2 : 3). A <strong>part-to-whole</strong> ratio compares a component against the total mixture: with 2 + 3 = 5 cups altogether, concentrate makes up 2 out of 5 parts, or 40 percent of the total. Converting a part-to-part ratio into a percentage always requires adding the terms first; dividing 2 by 3 gives 66.67 percent, which is the concentrate measured against water, not against the drink.</p>
+
+<h2>Core Ratio Formulas</h2>
+<ul>
+<li><strong>Simplify by the greatest common divisor (GCD):</strong> A : B = (A &divide; g) : (B &divide; g), where g = gcd(A, B)</li>
+<li><strong>Check equivalent ratios:</strong> A : B = C : D whenever A &times; D = B &times; C (cross-multiplication)</li>
+<li><strong>Scale a ratio:</strong> (kA) : (kB) is equivalent to A : B for any positive factor k</li>
+<li><strong>Solve a proportion:</strong> D = (B &times; C) &divide; A, and C = (A &times; D) &divide; B</li>
+<li><strong>Split a total T in the ratio A : B : C:</strong> one part = T &divide; (A + B + C), then multiply each term by one part</li>
+<li><strong>Part-to-whole share:</strong> A's share of the total = A &divide; (A + B + C) &times; 100%</li>
+</ul>
+<p>When inputs contain decimals, multiply every term by 10 raised to the largest number of decimal places to turn them into integers, find the integer GCD, and then divide. For example, 0.75 : 1.25 becomes 75 : 125, whose GCD is 25, reducing to 3 : 5. This avoids floating-point errors such as getting 2.0000000000000004 : 3 from a naive division.</p>
+
+<h2>Worked Examples of Simplifying Ratios</h2>
+<p>A video editor wants to reduce a 1920 by 1080 frame to its simplest shape. The GCD of 1920 and 1080 is 120, so 1920 &divide; 120 = 16 and 1080 &divide; 120 = 9, giving 16 : 9. The first term is 64 percent of the total width-plus-height and the second is 36 percent. A concrete mix specified as 24 : 36 : 60 has a GCD of 12, reducing to 2 : 3 : 5, which is much easier to measure on site.</p>
+<p>Decimal ratios are just as manageable. A dressing recipe calling for 1.5 parts oil to 2.25 parts vinegar becomes 150 : 225 after multiplying by 100, and dividing by 75 gives 2 : 3. Note that the scale factor here is 0.75, not 75: dividing 1.5 by 0.75 yields 2, and dividing 2.25 by 0.75 yields 3. The integer scaling is only a temporary trick to find the GCD exactly.</p>
+
+<h2>Solving Proportions by Cross-Multiplication</h2>
+<p>Suppose a map uses a scale of 2 : 3 and you know the first measured distance is 8 cm; what is the second distance? Set up 2 : 3 = 8 : D. Cross-multiplying gives 2 &times; D = 3 &times; 8 = 24, so D = 12 cm. The same structure solves recipe scaling: if 2 cups of flour pair with 3 cups of milk, then 8 cups of flour require 12 cups of milk to keep the same consistency.</p>
+<p>Proportions also underpin unit rates and similar triangles. If a 3-meter pole casts a 4-meter shadow, a nearby tree casting a 12-meter shadow has height H satisfying 3 : 4 = H : 12, so H = (3 &times; 12) &divide; 4 = 9 meters. Always place corresponding quantities in the same position on both sides of the equation; mixing a height with a shadow length on opposite sides is the most frequent source of wrong answers.</p>
+
+<h2>Splitting Money and Resources in a Ratio</h2>
+<p>Business partners often agree to divide profits in proportion to capital contributed, and households use the same method to allocate a budget. If three partners contributed in the ratio 2 : 3 : 5 and the distributable profit is $1,200, the sum of the parts is 10, so one part is $120. The shares are $240, $360 and $600, which add to $1,200 and reduce back to 2 : 3 : 5. For a two-way split of $1,000 in a 2 : 3 ratio, one part is $200 and the shares are $400 and $600.</p>
+<p>The Split a Total mode is also handy for adjusting recipes to a fixed batch size. If a blend uses a 2 : 3 : 5 ratio and you only have 500 grams total, you get 100 g, 150 g and 250 g. Because the total is fixed, no leftover ingredients remain, unlike scaling by an arbitrary factor that might overshoot what you have on hand.</p>
+
+<h2>Common Ratio Reference Table</h2>
+<p>This quick chart shows equivalent forms for frequently used two-part ratios, including the decimal quotient of the first term divided by the second and the share of the whole taken by the first term.</p>
+<table>
+<tr><th>Original ratio</th><th>Simplified</th><th>A / B decimal</th><th>A's share of total</th><th>B's share of total</th></tr>
+<tr><td>12 : 18</td><td>2 : 3</td><td>0.6667</td><td>40.00%</td><td>60.00%</td></tr>
+<tr><td>24 : 36</td><td>2 : 3</td><td>0.6667</td><td>40.00%</td><td>60.00%</td></tr>
+<tr><td>1920 : 1080</td><td>16 : 9</td><td>1.7778</td><td>64.00%</td><td>36.00%</td></tr>
+<tr><td>1440 : 1080</td><td>4 : 3</td><td>1.3333</td><td>57.14%</td><td>42.86%</td></tr>
+<tr><td>1.5 : 2.25</td><td>2 : 3</td><td>0.6667</td><td>40.00%</td><td>60.00%</td></tr>
+<tr><td>0.75 : 1.25</td><td>3 : 5</td><td>0.6000</td><td>37.50%</td><td>62.50%</td></tr>
+<tr><td>50 : 200</td><td>1 : 4</td><td>0.2500</td><td>20.00%</td><td>80.00%</td></tr>
+<tr><td>3 : 4 = 12 : ?</td><td>3 : 4 = 12 : 16</td><td>0.7500</td><td>42.86%</td><td>57.14%</td></tr>
+</table>
+
+<h2>Ratios in Everyday Life</h2>
+<p>In the kitchen, a 1 : 2 coffee-to-water ratio means one gram of coffee for every two grams of water for a concentrated brew, while a 1 : 16 ratio is typical for filter coffee. Bakers use baker's percentages, where flour is always 100 percent and other ingredients are expressed as ratios of that base. Contractors specify concrete as 1 : 2 : 3 for cement, sand and aggregate, and a small error in the ratio changes both strength and workability.</p>
+<p>On screens, an aspect ratio such as 16 : 9 compares pixel width with pixel height; simplifying 1920 : 1080 confirms that a Full HD frame and a 1280 : 720 frame share the same shape. In finance, debt-to-equity and price-to-earnings figures are ratios that let you compare companies of very different sizes. Odds in sports and games are another ratio: 3 : 1 against means three unfavorable outcomes for every one favorable outcome, corresponding to a 25 percent chance rather than 75 percent.</p>
+
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><strong>Reversing the order.</strong> Boys-to-girls is not the same as girls-to-boys; write the terms in the order the question states.</li>
+<li><strong>Forgetting to match units.</strong> Convert 2 m to 200 cm before comparing it with 50 cm, otherwise the ratio is off by a factor of 100.</li>
+<li><strong>Adding the same amount to both terms.</strong> Scaling requires multiplication or division; adding 5 to both sides of 2 : 3 produces 7 : 8, which is a different ratio.</li>
+<li><strong>Treating part-to-part as a percentage.</strong> In 2 : 3, the first part is 2 out of 5 total parts (40 percent), not 2 out of 3 (66.67 percent).</li>
+<li><strong>Dividing by zero or mismatching proportion positions.</strong> A proportion needs positive denominators, and corresponding quantities must sit in the same slot on both sides.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>How do I simplify a ratio that contains decimals like 1.5 : 2.25?</h3>
+<p>Multiply both terms by the smallest power of 10 that removes every decimal place. For 1.5 : 2.25, multiply by 100 to get 150 : 225, then divide both terms by their greatest common divisor, 75, to get 2 : 3. You can check the answer by dividing 1.5 by 2.25 and 2 by 3; both equal 0.6667. This tool applies the same scaling automatically before running Euclid's algorithm.</p>
+<h3>What is the difference between a ratio and a proportion?</h3>
+<p>A ratio compares two quantities, such as 2 cups of concentrate to 3 cups of water, written 2 : 3. A proportion is a statement that two ratios are equal, such as 2 : 3 = 8 : 12. To check whether a proportion is true, cross-multiply: 2 times 12 equals 24 and 3 times 8 equals 24, so the two ratios match. If the cross-products differ, the ratios are not equivalent.</p>
+<h3>How do I split $1,000 in a 2 : 3 ratio?</h3>
+<p>Add the ratio terms to find the total number of parts: 2 + 3 = 5 parts. Divide the total amount by the part count: $1,000 / 5 = $200 per part. Then multiply each term by $200, giving $400 and $600. The two shares add back to $1,000, and $400 / $600 reduces to 2 : 3. Use the Split a Total mode above for three or more terms, such as a 2 : 3 : 5 partnership split.</p>
+<h3>Does the order of the numbers in a ratio matter?</h3>
+<p>Yes, order defines which quantity is being compared to which. In a class with 12 boys and 18 girls, the boys-to-girls ratio is 12 : 18, or 2 : 3, while the girls-to-boys ratio is 18 : 12, or 3 : 2. Reversing the terms gives the reciprocal, not the same ratio. Always write the quantities in the exact order named in the question, and label each term so you do not accidentally swap them.</p>
+<h3>Why do I have to convert to the same unit before making a ratio?</h3>
+<p>A ratio only compares quantities measured in the same unit. Comparing 50 cm to 2 m directly as 50 : 2 suggests a 25-fold difference, but converting 2 m to 200 cm gives the true ratio 50 : 200, or 1 : 4. Convert both quantities to the smaller unit first, then simplify. Also remember that adding the same number to both terms changes the ratio: 2 : 3 plus 1 to each side becomes 3 : 4, not 2 : 3.</p>
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+var aEl=document.getElementById('a'),
+    bEl=document.getElementById('b'),
+    cEl=document.getElementById('c'),
+    dEl=document.getElementById('d'),
+    modeEl=document.getElementById('mode'),
+    unkEl=document.getElementById('unknown'),
+    facEl=document.getElementById('factor'),
+    lblC=document.getElementById('lblC'),
+    lblD=document.getElementById('lblD'),
+    lblFactor=document.getElementById('lblFactor'),
+    unknownWrap=document.getElementById('unknownWrap'),
+    factorWrap=document.getElementById('factorWrap'),
+    calcBtn=document.getElementById('calcBtn'),
+    resOut=document.getElementById('resOut'),
+    resTbl=document.getElementById('resTbl');
+
+function gcd(x,y){ x=Math.abs(x); y=Math.abs(y); while(y){ var t=x%y; x=y; y=t; } return x; }
+function fmt(n){ return (Math.round(n*1000000)/1000000).toString(); }
+function dec(n){ var s=String(n); return (s.indexOf('.')>=0)?s.split('.')[1].length:0; }
+function scaleInts(arr){
+  var maxd=0;
+  for(var i=0;i<arr.length;i++){ maxd=Math.max(maxd,dec(arr[i])); }
+  var mul=Math.pow(10,maxd);
+  var ints=arr.map(function(v){ return Math.round(v*mul); });
+  var g=0;
+  for(var j=0;j<ints.length;j++){ g=gcd(g,ints[j]); }
+  if(g===0) g=1;
+  var out=ints.map(function(v){ return v/g; });
+  return {terms:out, factor:(mul/g), gcdInt:g};
+}
+
+function updateUI(){
+  var m=modeEl.value;
+  lblC.textContent = (m==='split') ? 'Third term (C, optional)' : 'Third term (C, optional)';
+  lblD.style.display=(m==='proportion')?'block':'none';
+  dEl.style.display=(m==='proportion')?'block':'none';
+  unknownWrap.style.display=(m==='proportion')?'block':'none';
+  factorWrap.style.display=(m==='scale'||m==='split')?'block':'none';
+  lblFactor.textContent=(m==='scale')?'Scale factor':'Total amount to split';
+  if(m==='simplify'){ aEl.value='1920'; bEl.value='1080'; cEl.value=''; }
+  else if(m==='proportion'){ aEl.value='3'; bEl.value='4'; cEl.value='12'; dEl.value=''; }
+  else if(m==='scale'){ aEl.value='2'; bEl.value='3'; cEl.value=''; facEl.value='4'; }
+  else { aEl.value='2'; bEl.value='3'; cEl.value='5'; facEl.value='1200'; }
+  calcBtn.click();
+}
+modeEl.onchange=updateUI;
+unkEl.onchange=function(){ calcBtn.click(); };
+
+calcBtn.onclick=function(){
+  var m=modeEl.value;
+  var A=parseFloat(aEl.value), B=parseFloat(bEl.value), C=(cEl.value===''?null:parseFloat(cEl.value)), D=parseFloat(dEl.value), F=parseFloat(facEl.value);
+  var rows='', out='';
+  function fail(msg){ resOut.textContent=msg; resTbl.innerHTML=''; }
+  function table(rs){ resTbl.innerHTML='<tr><th>Metric</th><th>Value</th></tr>'+rs.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join(''); }
+
+  if(isNaN(A)||isNaN(B)||A<0||B<0){ fail('Enter valid non-negative numbers for A and B'); return; }
+  if(C!==null&&(isNaN(C)||C<0)){ fail('Third term must be a non-negative number'); return; }
+
+  if(m==='simplify'){
+    var terms=(C!==null)?[A,B,C]:[A,B];
+    var sc=scaleInts(terms);
+    var t=sc.terms;
+    if(t.every(function(v){return v===0;})){ fail('At least one term must be greater than zero'); return; }
+    var sum=t.reduce(function(x,y){return x+y;},0);
+    var ratioStr=t.join(' : ');
+    out='Simplified ratio = <span class="hl" style="font-size:22px">'+ratioStr+'</span>';
+    rows=[
+      ['Simplified whole-number ratio',ratioStr],
+      ['Decimal scaling factor applied','x '+fmt(sc.factor)],
+      ['Equivalent integer GCD',fmt(sc.gcdInt)],
+      ['A / B as a decimal', B>0?fmt(A/B):'undefined'],
+      ['A / B as a fraction', B>0?fmt(sc.terms[0])+' / '+fmt(sc.terms[1]):'undefined'],
+      ['Sum of simplified terms',fmt(sum)]
+    ];
+    for(var i=0;i<t.length;i++){
+      rows.push(['Share of term '+String.fromCharCode(65+i), sum>0?fmt(t[i]/sum*100)+'%':'0%']);
+    }
+    resOut.innerHTML=out;
+    table(rows);
+  } else if(m==='proportion'){
+    var u=unkEl.value;
+    var vals={A:A,B:B,C:C,D:D};
+    if(u==='D'&&(isNaN(C)||C<0)){ fail('Enter C to solve for D'); return; }
+    if(u==='C'&&(isNaN(D)||D<0)){ fail('Enter D to solve for C'); return; }
+    if(u==='B'&&(isNaN(C)||C<0||isNaN(D)||D<0)){ fail('Enter C and D to solve for B'); return; }
+    if(u==='A'&&(isNaN(C)||C<0||isNaN(D)||D<0)){ fail('Enter C and D to solve for A'); return; }
+    var known={A:A,B:B,C:C,D:D};
+    // Cross-multiplication: A * D = B * C
+    var divisor = {A:D, B:C, C:B, D:A}[u];
+    var numerator = {A:B*C, B:A*D, C:A*D, D:B*C}[u];
+    if(divisor===0||isNaN(divisor)){ fail('The divisor term must be greater than zero'); return; }
+    var solved = numerator / divisor;
+    if(!isFinite(solved)||solved<0){ fail('Check that all known terms are valid'); return; }
+    known[u]=solved;
+    out='Proportion '+fmt(known.A)+' : '+fmt(known.B)+' = '+fmt(known.C)+' : '+fmt(known.D)+' &nbsp;→&nbsp; <span class="hl" style="font-size:22px">'+u+' = '+fmt(solved)+'</span>';
+    rows=[
+      ['Solved term '+u,fmt(solved)],
+      ['Cross-product A x D',fmt(known.A*known.D)],
+      ['Cross-product B x C',fmt(known.B*known.C)],
+      ['Scale factor (C / A)', A>0?fmt(known.C/A):'undefined']
+    ];
+    resOut.innerHTML=out;
+    table(rows);
+  } else if(m==='scale'){
+    if(isNaN(F)){ fail('Enter a valid scale factor'); return; }
+    var terms2=(C!==null)?[A,B,C]:[A,B];
+    var scaled=terms2.map(function(v){return v*F;});
+    out='Scaled ratio = <span class="hl" style="font-size:22px">'+scaled.map(fmt).join(' : ')+'</span>';
+    rows=[['Scale factor','x '+fmt(F)]];
+    for(var k=0;k<scaled.length;k++){
+      rows.push(['Term '+String.fromCharCode(65+k)+' after scaling',fmt(scaled[k])]);
+    }
+    var s2=scaled.reduce(function(x,y){return x+y;},0);
+    rows.push(['New total',fmt(s2)]);
+    resOut.innerHTML=out;
+    table(rows);
+  } else {
+    if(isNaN(F)||F<0){ fail('Enter a valid total amount'); return; }
+    var terms3=(C!==null)?[A,B,C]:[A,B];
+    var sum3=terms3.reduce(function(x,y){return x+y;},0);
+    if(sum3<=0){ fail('The ratio terms must sum to more than zero'); return; }
+    var onePart=F/sum3;
+    var shares=terms3.map(function(v){return v*onePart;});
+    out='Shares = <span class="hl" style="font-size:22px">'+shares.map(fmt).join(' , ')+'</span>';
+    rows=[['Total amount',fmt(F)],['Sum of ratio parts',fmt(sum3)],['Value of one part',fmt(onePart)]];
+    for(var p=0;p<shares.length;p++){
+      rows.push(['Share for term '+String.fromCharCode(65+p),fmt(shares[p])+' ('+fmt(terms3[p]/sum3*100)+'%)']);
+    }
+    rows.push(['Check: sum of shares',fmt(shares.reduce(function(x,y){return x+y;},0))]);
+    resOut.innerHTML=out;
+    table(rows);
+  }
+};
+updateUI();
+</script>
+<script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>
