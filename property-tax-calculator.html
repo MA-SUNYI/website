@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Tax Calculator | Estimate Annual Tax &amp; Effective Rate</title>
+<meta name="description" content="Estimate annual property tax from market value, assessment ratio, exemptions and millage rate, with monthly escrow, effective tax rate and a millage conversion chart.">
+<link rel="canonical" href="https://www.xiake.icu/property-tax-calculator.html">
+<meta name="keywords" content="property tax calculator, millage rate calculator, estimated property tax, assessed value calculator, homestead exemption calculator, effective tax rate">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+input,select{width:100%;padding:12px;border:1px solid #dde0e7;border-radius:8px;font-size:16px;box-sizing:border-box;}
+button{padding:13px 22px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:16px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+.result-text{font-size:18px;font-weight:600;color:#2563eb;margin-top:16px;line-height:2;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-weight:400;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+.hl{color:#0f9d58;font-weight:600;}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Property Tax Calculator", "description": "Estimate annual and monthly property tax from market value, assessment ratio, exemptions and millage rate, with effective tax rate and a millage conversion chart.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://www.xiake.icu/property-tax-calculator.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a mill and how does it convert to a percentage?", "acceptedAnswer": {"@type": "Answer", "text": "One mill equals $1 of tax per $1,000 of taxable value, which is 0.1 percent. Ten mills equal 1 percent, 20 mills equal 2 percent, and 25 mills equal 2.5 percent. To convert mills to a percentage, divide by 10; to convert a percentage to mills, multiply by 10. Local tax bills usually list several separate millage levies that you add together before multiplying by your taxable value."}}, {"@type": "Question", "name": "Why is my assessed value different from my home's market value?", "acceptedAnswer": {"@type": "Answer", "text": "Assessed value is market value multiplied by the jurisdiction's assessment ratio. In an area with an 80 percent ratio, a $400,000 home has an assessed value of $320,000 even though its sale price is $400,000. Some places assess at full market value while others use a lower statutory fraction, and assessment caps can also hold the assessed value below the current market price for long-time owners."}}, {"@type": "Question", "name": "How do homestead exemptions change my property tax bill?", "acceptedAnswer": {"@type": "Answer", "text": "Exemptions are subtracted from assessed value before the millage rate is applied. For example, a $50,000 homestead exemption on a $400,000 assessed home leaves $350,000 of taxable value. At 20 mills the tax is $7,000 instead of $8,000, a saving of $1,000 per year. Exemption amounts and eligibility rules are set by each state or county, and they usually require the property to be your primary residence."}}, {"@type": "Question", "name": "How much should I budget per month for property tax in escrow?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your estimated annual tax by 12. A $6,000 annual bill translates to $500 per month, which your mortgage servicer adds to the principal, interest and insurance portion of your payment. Because levies and assessments tend to rise, budgeting 5 to 10 percent above the current estimate gives you a cushion against an escrow shortage at the next annual review."}}, {"@type": "Question", "name": "What is the difference between effective tax rate and millage rate?", "acceptedAnswer": {"@type": "Answer", "text": "The millage rate is applied to taxable value after exemptions, while the effective tax rate is your actual annual tax divided by the home's market value. If a $400,000 home generates $5,400 in annual tax, the effective rate is 1.35 percent even when the combined millage is 20 mills (2.00 percent). The effective rate is the fairer figure for comparing total housing costs across different taxing districts."}}]}
+</script>
+<meta property="og:title" content="Property Tax Calculator | Estimate Annual Tax &amp; Effective Rate">
+<meta property="og:description" content="Estimate annual property tax from market value, assessment ratio, exemptions and millage rate, with monthly escrow, effective tax rate and a millage conversion chart.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/property-tax-calculator.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Property Tax Calculator | Estimate Annual Tax &amp; Effective Rate">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Estimate annual property tax from market value, assessment ratio, exemptions and millage rate, with monthly escrow, effective tax rate and a millage conversion chart.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./house-affordability-calculator.html">House Affordability Calculator</a>
+    <a href="./mortgage-calculator.html">Mortgage Calculator</a>
+    <a href="./rent-vs-buy-calculator.html">Rent vs Buy Calculator</a>
+    <a href="./cap-rate-calculator.html">Cap Rate Calculator</a>
+</div>
+
+<h1>Property Tax Calculator: Estimate Your Annual Tax Bill</h1>
+<p>Buying a home is rarely just about the mortgage payment. Property tax is a recurring local levy that can add several hundred dollars a month to your housing cost, and it rises when assessments or voter-approved levies change. Yet most buyers only see the number for the first time on a closing disclosure or an escrow statement.</p>
+<p>This calculator turns the four inputs on a local tax bill — market value, assessment ratio, exemptions and millage rate — into an estimated annual tax, a monthly escrow amount and an effective tax rate measured against the home's actual market value. It also builds a sensitivity table so you can see how the bill changes if the assessed value or levy shifts. All calculations run locally in your browser with no signup.</p>
+<div class="ad-box"></div>
+<div class="tool-card">
+    <div class="input-row">
+        <div class="field"><label for="market">Estimated market value ($)</label>
+            <input type="number" id="market" value="400000" min="0" step="any" placeholder="400000">
+        </div>
+        <div class="field"><label for="ratio">Assessment ratio (%)</label>
+            <input type="number" id="ratio" value="100" min="0" max="100" step="any" placeholder="100">
+        </div>
+        <div class="field"><label for="exempt">Exemptions ($)</label>
+            <input type="number" id="exempt" value="0" min="0" step="any" placeholder="0">
+        </div>
+    </div>
+    <div class="input-row">
+        <div class="field"><label for="taxRate">Local tax rate</label>
+            <input type="number" id="taxRate" value="20" min="0" step="any" placeholder="20">
+        </div>
+        <div class="field"><label for="rateUnit">Rate unit</label>
+            <select id="rateUnit">
+                <option value="mills" selected>Mills ($ per $1,000 of taxable value)</option>
+                <option value="percent">Percentage of taxable value (%)</option>
+                <option value="per100">Dollars per $100 of taxable value</option>
+            </select>
+        </div>
+        <div class="field"><label for="prec">Decimal places</label>
+            <select id="prec">
+                <option value="2" selected>2 decimal places</option>
+                <option value="0">Whole dollars</option>
+                <option value="1">1 decimal place</option>
+            </select>
+        </div>
+    </div>
+    <div class="input-row"><button id="calcBtn">Calculate property tax</button></div>
+    <div class="result-text" id="resOut">Result:</div>
+    <table id="resTbl"></table>
+    <h3>What if the market value changes?</h3>
+    <table id="sensTbl"></table>
+    <p class="note">Enter the levy for your specific taxing district: county, city, school district and any special assessment district. Rates vary dramatically between neighboring towns, so use your county assessor's published millage rather than a statewide average.</p>
+</div>
+<h2>How a Property Tax Bill Is Built</h2>
+<p>Almost every local property tax follows the same chain of four steps. First, the assessor estimates a <strong>market value</strong>, usually from recent arm's-length sales of comparable homes. Second, a jurisdiction applies an <strong>assessment ratio</strong> to produce the assessed value. Some states assess at 100 percent of market value, while others use 60, 70 or 80 percent, or separate schedules for residential and commercial property.</p>
+<p>Third, qualifying <strong>exemptions</strong> are subtracted from the assessed value. A homestead exemption protects a primary residence, and additional exemptions may exist for seniors, veterans, people with disabilities or renewable-energy improvements. Finally, the remaining <strong>taxable value</strong> is multiplied by the combined <strong>millage rate</strong> set by each taxing authority that serves the parcel.</p>
+<ul>
+<li><strong>Assessed value:</strong> market value &times; assessment ratio</li>
+<li><strong>Taxable value:</strong> max(0, assessed value &minus; total exemptions)</li>
+<li><strong>Annual tax:</strong> taxable value &times; millage rate &divide; 1,000</li>
+<li><strong>Monthly escrow:</strong> annual tax &divide; 12</li>
+<li><strong>Effective tax rate:</strong> annual tax &divide; market value &times; 100</li>
+</ul>
+<p>The effective tax rate is the number to compare when weighing two homes in different counties. A 2.0 percent millage on a 70 percent assessment ratio with a $40,000 exemption produces an effective rate well below 2 percent of market value, while the same 2.0 percent levy at a 100 percent ratio with no exemption costs far more.</p>
+
+<h2>Millage Rate Conversion Chart</h2>
+<p>A mill is one dollar of tax per $1,000 of taxable value, which equals one tenth of one percent. Local officials often quote levies in mills, while mortgage lenders talk in percentages. This chart translates between the two and shows the annual tax on a $300,000 fully taxable property.</p>
+<table>
+<tr><th>Mills</th><th>Percent of taxable value</th><th>Dollars per $100</th><th>Tax on $300,000 taxable value</th></tr>
+<tr><td>5 mills</td><td>0.50%</td><td>$0.50</td><td>$1,500.00</td></tr>
+<tr><td>10 mills</td><td>1.00%</td><td>$1.00</td><td>$3,000.00</td></tr>
+<tr><td>15 mills</td><td>1.50%</td><td>$1.50</td><td>$4,500.00</td></tr>
+<tr><td>20 mills</td><td>2.00%</td><td>$2.00</td><td>$6,000.00</td></tr>
+<tr><td>25 mills</td><td>2.50%</td><td>$2.50</td><td>$7,500.00</td></tr>
+<tr><td>30 mills</td><td>3.00%</td><td>$3.00</td><td>$9,000.00</td></tr>
+<tr><td>40 mills</td><td>4.00%</td><td>$4.00</td><td>$12,000.00</td></tr>
+</table>
+<p>Your total millage is the sum of separate levies. A single bill might combine 6 mills for the county, 4 for the city, 9 for schools, 2 for a library district and 1 for a fire district, for a combined 22 mills. Voter-approved bond measures can add temporary mills that expire after a fixed term, so a levy from last year is not always a safe forecast for the next decade.</p>
+
+<h2>Worked Estimate for a $400,000 Home</h2>
+<p>Suppose a home has a market value of $400,000 in a jurisdiction with an 80 percent assessment ratio, a $50,000 homestead exemption and a combined levy of 20 mills. Assessed value is 400,000 &times; 0.80 = $320,000. Subtracting the exemption leaves $270,000 of taxable value. At 20 mills, annual tax is 270,000 &times; 0.020 = $5,400, or $450 per month if collected through escrow. The effective rate is 5,400 &divide; 400,000 = 1.35 percent of market value, noticeably lower than the headline 2.00 percent levy.</p>
+<p>Now remove the exemption and raise the assessment ratio to 100 percent. Taxable value becomes $400,000 and the annual bill jumps to $8,000, or $666.67 per month. That $2,600 annual gap is why reading the exemption rules and assessment ratio matters more than comparing headline millage rates alone.</p>
+<p>For an investment property with no homestead exemption, the same $400,000 home assessed at 100 percent and taxed at 20 mills costs $8,000 a year. That expense directly lowers net operating income: on a property collecting $36,000 in annual rent, the tax bill consumes 22.2 percent of gross rent before insurance, maintenance and vacancy.</p>
+
+<h2>Escrow, Payment Timing and Cash Flow</h2>
+<p>Lenders that collect property tax through an escrow account divide the estimated annual bill by twelve and add it to your monthly mortgage payment. In the first year, the lender may also collect a cushion of up to two months of taxes, which makes the initial payment larger than the steady-state amount. Every year the servicer performs an escrow analysis; if taxes rose, you may face a shortage bill or a higher monthly payment.</p>
+<p>Self-paying owners avoid escrow shortages but must plan for lumpy payments. Some jurisdictions bill twice a year, others annually, and due dates vary from fall to spring. Setting aside one twelfth of the estimated annual tax each month into a separate savings account mimics escrow without handing cash to a servicer. Remember that special assessments for paving, sewer or storm-water work may appear as a separate line item that is not included in the standard millage calculation.</p>
+
+<h2>Assessment Caps, Appeals and Reassessment Cycles</h2>
+<p>Many states limit how quickly a home's assessed value can grow. A cap of 2 percent per year, for instance, means a long-time owner's assessed value can lag far behind market value, while a new buyer is assessed at the full purchase price at sale. This creates the surprising situation where two identical neighboring houses carry very different tax bills. When you buy, ask for the current assessed value from the county record and do not assume the seller's bill will carry over.</p>
+<p>If your assessment appears out of line with comparable sales, most counties allow a formal appeal within a specified window after the assessment notice is mailed. Strong appeals rely on recent closed sales of truly comparable properties, documented condition problems or errors in square footage, lot size or features. Filing deadlines are strict and can be as short as 30 days, so check the notice date immediately rather than waiting until the bill arrives. A successful appeal lowers the assessed value, and therefore every future year's tax until the next reassessment.</p>
+
+<h2>Common Mistakes When Estimating Property Tax</h2>
+<ul>
+<li><strong>Using the listing price as taxable value.</strong> Assessment ratios and exemptions usually make taxable value smaller than the purchase price, while a reassessment after sale can make it larger than the previous owner's figure.</li>
+<li><strong>Forgetting school and special-district levies.</strong> The county rate alone is only part of the total millage printed on your bill.</li>
+<li><strong>Ignoring assessment caps and sale-triggered reassessment.</strong> A low current bill for the seller does not predict a low bill for a new owner.</li>
+<li><strong>Confusing the millage rate with the effective rate.</strong> Compare homes using annual tax divided by market value, not the headline tax rate.</li>
+<li><strong>Treating the estimate as an official bill.</strong> Use this tool for budgeting and comparison, then confirm the exact amount with your county tax assessor or treasurer.</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>What is a mill and how does it convert to a percentage?</h3>
+<p>One mill equals $1 of tax per $1,000 of taxable value, which is 0.1 percent. Ten mills equal 1 percent, 20 mills equal 2 percent, and 25 mills equal 2.5 percent. To convert mills to a percentage, divide by 10; to convert a percentage to mills, multiply by 10. Local tax bills usually list several separate millage levies that you add together before multiplying by your taxable value.</p>
+<h3>Why is my assessed value different from my home's market value?</h3>
+<p>Assessed value is market value multiplied by the jurisdiction's assessment ratio. In an area with an 80 percent ratio, a $400,000 home has an assessed value of $320,000 even though its sale price is $400,000. Some places assess at full market value while others use a lower statutory fraction, and assessment caps can also hold the assessed value below the current market price for long-time owners.</p>
+<h3>How do homestead exemptions change my property tax bill?</h3>
+<p>Exemptions are subtracted from assessed value before the millage rate is applied. For example, a $50,000 homestead exemption on a $400,000 assessed home leaves $350,000 of taxable value. At 20 mills the tax is $7,000 instead of $8,000, a saving of $1,000 per year. Exemption amounts and eligibility rules are set by each state or county, and they usually require the property to be your primary residence.</p>
+<h3>How much should I budget per month for property tax in escrow?</h3>
+<p>Divide your estimated annual tax by 12. A $6,000 annual bill translates to $500 per month, which your mortgage servicer adds to the principal, interest and insurance portion of your payment. Because levies and assessments tend to rise, budgeting 5 to 10 percent above the current estimate gives you a cushion against an escrow shortage at the next annual review.</p>
+<h3>What is the difference between effective tax rate and millage rate?</h3>
+<p>The millage rate is applied to taxable value after exemptions, while the effective tax rate is your actual annual tax divided by the home's market value. If a $400,000 home generates $5,400 in annual tax, the effective rate is 1.35 percent even when the combined millage is 20 mills (2.00 percent). The effective rate is the fairer figure for comparing total housing costs across different taxing districts.</p>
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+var marketEl=document.getElementById('market'),
+    ratioEl=document.getElementById('ratio'),
+    exemptEl=document.getElementById('exempt'),
+    rateEl=document.getElementById('taxRate'),
+    unitEl=document.getElementById('rateUnit'),
+    precEl=document.getElementById('prec'),
+    calcBtn=document.getElementById('calcBtn'),
+    resOut=document.getElementById('resOut'),
+    resTbl=document.getElementById('resTbl'),
+    sensTbl=document.getElementById('sensTbl');
+
+function fmt(n,d){
+  var f=Math.pow(10,d);
+  return (Math.round(n*f)/f).toFixed(d);
+}
+function money(n,d){ return '$'+fmt(n,d); }
+function pct(n,d){ return fmt(n,d)+'%'; }
+
+function compute(market,ratio,exempt,rate,unit){
+  var assessed=market*ratio/100;
+  var taxable=Math.max(0,assessed-exempt);
+  var mills=(unit==='mills')?rate:(unit==='percent')?rate*10:rate*10;
+  var tax=taxable*mills/1000;
+  var eff=market>0?tax/market*100:0;
+  return {assessed:assessed,taxable:taxable,mills:mills,tax:tax,monthly:tax/12,eff:eff};
+}
+
+calcBtn.onclick=function(){
+  var market=parseFloat(marketEl.value),
+      ratio=parseFloat(ratioEl.value),
+      exempt=parseFloat(exemptEl.value),
+      rate=parseFloat(rateEl.value),
+      unit=unitEl.value,
+      d=parseInt(precEl.value,10);
+  if(isNaN(market)||market<0||isNaN(ratio)||ratio<0||ratio>100||isNaN(exempt)||exempt<0||isNaN(rate)||rate<0){
+    resOut.textContent='Enter valid numbers (assessment ratio between 0 and 100)';
+    resTbl.innerHTML=''; sensTbl.innerHTML='';
+    return;
+  }
+  var r=compute(market,ratio,exempt,rate,unit);
+  resOut.innerHTML='Estimated annual property tax: <span class="hl" style="font-size:22px">'+money(r.tax,d)+'</span> &nbsp;('+money(r.monthly,d)+'/month)';
+  resTbl.innerHTML='<tr><th>Metric</th><th>Value</th></tr>'
+    +'<tr><td>Market value</td><td>'+money(market,d)+'</td></tr>'
+    +'<tr><td>Assessed value ('+fmt(ratio,2)+'% ratio)</td><td>'+money(r.assessed,d)+'</td></tr>'
+    +'<tr><td>Exemptions</td><td>'+money(exempt,d)+'</td></tr>'
+    +'<tr><td>Taxable value</td><td>'+money(r.taxable,d)+'</td></tr>'
+    +'<tr><td>Combined millage</td><td>'+fmt(r.mills,3)+' mills ('+fmt(r.mills/10,3)+'%)</td></tr>'
+    +'<tr><td>Annual property tax</td><td>'+money(r.tax,d)+'</td></tr>'
+    +'<tr><td>Monthly escrow estimate</td><td>'+money(r.monthly,d)+'</td></tr>'
+    +'<tr><td>Effective rate on market value</td><td>'+pct(r.eff,Math.max(d,2))+'</td></tr>'
+    +'<tr><td>Tax per $1,000 of market value</td><td>'+money(market>0?r.tax/market*1000:0,d)+'</td></tr>';
+  var factors=[0.8,0.9,1,1.1,1.2], rows='<tr><th>Market value scenario</th><th>Market value</th><th>Taxable value</th><th>Annual tax</th><th>Monthly</th></tr>';
+  factors.forEach(function(f){
+    var s=compute(market*f,ratio,exempt,rate,unit);
+    rows+='<tr><td>'+(f===1?'Current estimate':(f<1?'-'+Math.round((1-f)*100)+'%':'+'+Math.round((f-1)*100)+'%'))+'</td>'
+      +'<td>'+money(market*f,d)+'</td><td>'+money(s.taxable,d)+'</td>'
+      +'<td>'+money(s.tax,d)+'</td><td>'+money(s.monthly,d)+'</td></tr>';
+  });
+  sensTbl.innerHTML=rows;
+};
+unitEl.onchange=function(){
+  rateEl.value=(unitEl.value==='mills')?'20':(unitEl.value==='percent'?'2':'2');
+  calcBtn.click();
+};
+calcBtn.click();
+</script>
+<script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>
