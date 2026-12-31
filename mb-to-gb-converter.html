@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MB to GB Converter | Convert Megabytes and Gigabytes Instantly</title>
+<meta name="description" content="Convert MB to GB and GB to MB in decimal (1000) or binary (1024) units, with byte equivalents, IEC names and download time estimates.">
+<link rel="canonical" href="https://www.xiake.icu/mb-to-gb-converter.html">
+<meta name="keywords" content="MB to GB converter, megabytes to gigabytes, GB to MB converter, 1024 vs 1000 converter, MiB to GB, file size converter">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+input,select{width:100%;padding:12px;border:1px solid #dde0e7;border-radius:8px;font-size:16px;box-sizing:border-box;}
+button{padding:13px 22px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:16px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+.result-text{font-size:18px;font-weight:600;color:#2563eb;margin-top:16px;line-height:2;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-weight:400;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+.hl{color:#0f9d58;font-weight:600;}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MB to GB Converter", "description": "Convert megabytes to gigabytes and gigabytes to megabytes using binary 1024 or decimal 1000 conventions, with byte equivalents, IEC units and download time estimates.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://www.xiake.icu/mb-to-gb-converter.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many MB are in 1 GB, and why do some sources say 1000 and others say 1024?", "acceptedAnswer": {"@type": "Answer", "text": "Both answers are used in different contexts. In the decimal SI system used by storage manufacturers and networking, 1 GB is 1,000 MB, because giga means one billion. In the binary system used by many operating systems for file sizes, 1 GiB is 1,024 MiB. Confusion arises because operating systems and websites often label binary gibibytes as GB. This converter lets you pick either base explicitly so you always know which convention produced the number."}}, {"@type": "Question", "name": "Why does my 500 GB hard drive show only about 465 GB on my computer?", "acceptedAnswer": {"@type": "Answer", "text": "The drive manufacturer advertises 500 GB using decimal gigabytes, or 500,000,000,000 bytes. When an operating system reports that same byte count using binary units, it divides by 1,024 three times, giving about 465.66 GiB. No storage is missing: the difference is purely the divisor. Formatting overhead, recovery partitions and reserved system space can reduce the visible figure by a little more."}}, {"@type": "Question", "name": "What is the difference between MiB and MB?", "acceptedAnswer": {"@type": "Answer", "text": "The International Electrotechnical Commission introduced binary prefixes in 1998 to remove the ambiguity. One mebibyte, abbreviated MiB, is always 1,048,576 bytes, or 1024 squared. One megabyte, abbreviated MB, strictly means 1,000,000 bytes in the SI system, although many programs still write MB when they mean MiB. If you want an unambiguous result, convert to bytes first and then divide by 1024 squared for MiB or by 1,000,000 for MB."}}, {"@type": "Question", "name": "How do I convert an internet speed in Mbps to MB per second?", "acceptedAnswer": {"@type": "Answer", "text": "Internet speeds are advertised in megabits per second, where one megabit is one million bits and eight bits make one byte. Divide the Mbps figure by 8 to get decimal MB per second, so a 100 Mbps connection delivers at most 12.5 MB/s, and a 1 Gbps connection delivers at most 125 MB/s. Real transfers run slower because of TCP overhead, latency, server limits and Wi-Fi signal loss, so expect roughly 85 to 95 percent of the theoretical ceiling."}}, {"@type": "Question", "name": "When should I use the 1000-based conversion instead of 1024-based?", "acceptedAnswer": {"@type": "Answer", "text": "Use decimal 1000-based units when comparing advertised drive capacities, cloud storage quotas, mobile data plans and network transfer rates, because those industries price and specify capacity in powers of ten. Use 1024-based binary units when checking file properties in Windows Explorer, sizing RAM or comparing the reported size of a downloaded file. If a purchase decision or billing threshold is involved, ask the provider which unit they use rather than assuming."}}]}
+</script>
+<meta property="og:title" content="MB to GB Converter | Convert Megabytes and Gigabytes Instantly">
+<meta property="og:description" content="Convert MB to GB and GB to MB in decimal (1000) or binary (1024) units, with byte equivalents, IEC names and download time estimates.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/mb-to-gb-converter.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MB to GB Converter | Convert Megabytes and Gigabytes Instantly">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Convert MB to GB and GB to MB in decimal (1000) or binary (1024) units, with byte equivalents, IEC names and download time estimates.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./video-file-size-calculator.html">Video File Size Calculator</a>
+    <a href="./pixel-size-converter.html">Pixel Size Converter</a>
+    <a href="./gallons-to-liters-converter.html">Gallons to Liters Converter</a>
+    <a href="./ml-to-cups-converter.html">ML to Cups Converter</a>
+</div>
+
+<h1>MB to GB Converter: Switch Between Megabytes and Gigabytes</h1>
+<p>Converting megabytes to gigabytes looks simple until two tools give you different answers for the same file. One says 1024 MB equals 1 GB, while another says 1000 MB equals 1 GB. Both are defensible, but they come from different measurement standards that are used by different parts of the computing industry.</p>
+<p>This converter makes the convention explicit. Choose MB to GB or GB to MB, pick binary 1024 or decimal 1000, and you get the exact result along with byte counts, unambiguous IEC units, the alternate convention for comparison and an estimated download time at your connection speed. All arithmetic runs locally in your browser.</p>
+<div class="ad-box"></div>
+<div class="tool-card">
+    <div class="input-row">
+        <div class="field"><label for="val">Value to convert</label>
+            <input type="number" id="val" value="1024" min="0" step="any">
+        </div>
+        <div class="field"><label for="dir">Direction</label>
+            <select id="dir">
+                <option value="mb-to-gb" selected>MB to GB</option>
+                <option value="gb-to-mb">GB to MB</option>
+            </select>
+        </div>
+        <div class="field"><label for="base">Conversion standard</label>
+            <select id="base">
+                <option value="binary" selected>Binary (1 GB = 1024 MB)</option>
+                <option value="decimal">Decimal SI (1 GB = 1000 MB)</option>
+            </select>
+        </div>
+    </div>
+    <div class="input-row">
+        <div class="field"><label for="speed">Connection speed for download estimate (Mbps)</label>
+            <input type="number" id="speed" value="100" min="0.1" step="any">
+        </div>
+    </div>
+    <div class="input-row"><button id="calcBtn">Convert now</button></div>
+    <div class="result-text" id="resOut">Result:</div>
+    <table id="resTbl"></table>
+    <h3>Binary vs decimal results for common values</h3>
+    <table id="cmpTbl"></table>
+    <h3>Quick MB to GB reference chart</h3>
+    <table id="chartTbl"></table>
+    <p class="note">The download estimate assumes a constant transfer rate with no protocol overhead, latency or server throttling. Real-world downloads are usually 10 to 15 percent slower than the headline Mbps figure suggests.</p>
+</div>
+
+<h2>Bytes, Bits and the Units Built on Them</h2>
+<p>A bit is a single binary digit, either zero or one. Eight bits make one byte, and a byte is the smallest unit that can represent a text character in common encodings. Everything else in storage arithmetic is a multiple of bytes: kilobytes, megabytes, gigabytes and terabytes. The prefix tells you the scale, but the size of the step between prefixes depends on whether the multiplier is ten to a power or two to a power.</p>
+<p>Bits and bytes also use different lowercase and uppercase symbols. A lowercase b means bit, while an uppercase B means byte, so 100 Mbps is a bit rate and 12.5 MB/s is the equivalent byte rate. Mixing the two is the most frequent source of tenfold or eightfold errors when estimating download times or comparing internet plans with file sizes.</p>
+
+<h2>Why There Are Two Answers: 1000 vs 1024</h2>
+<p>Early computer engineers worked in powers of two because memory addresses and binary arithmetic naturally group in multiples of 1,024. It was convenient to call 1,024 bytes a kilobyte and 1,048,576 bytes a megabyte, even though the prefix kilo normally means one thousand. For decades, operating systems and documentation used these binary multiples while writing the ordinary SI abbreviations KB, MB and GB.</p>
+<p>Storage manufacturers, on the other hand, build and sell drives using decimal capacity: a 1 TB drive contains one trillion bytes, not 1,099,511,627,776 bytes. In 1998 the International Electrotechnical Commission introduced distinct binary prefixes to settle the conflict. Under that standard, 1 MiB is exactly 1,048,576 bytes and 1 GiB is exactly 1,073,741,824 bytes, while 1 MB is one million bytes and 1 GB is one billion bytes. Some operating systems have adopted the IEC labels, but many interfaces still display GiB as GB, which keeps the old confusion alive.</p>
+
+<h2>Formulas and Worked Conversions</h2>
+<p>Once you know which base applies, the arithmetic is straightforward. In binary units, divide megabytes by 1,024 to get gibibytes and multiply gigabytes by 1,024 to get mebibytes. In decimal units, divide megabytes by 1,000 to get gigabytes and multiply gigabytes by 1,000 to get megabytes.</p>
+<ul>
+<li><strong>Binary MB to GB:</strong> GB = MB &divide; 1,024</li>
+<li><strong>Decimal MB to GB:</strong> GB = MB &divide; 1,000</li>
+<li><strong>Binary GB to MB:</strong> MB = GB &times; 1,024</li>
+<li><strong>Decimal GB to MB:</strong> MB = GB &times; 1,000</li>
+<li><strong>Bytes from MB:</strong> bytes = MB &times; 1,048,576 (binary) or MB &times; 1,000,000 (decimal)</li>
+</ul>
+<p>For example, 2,048 MB divides by 1,024 to exactly 2 GiB in binary units, but divides by 1,000 to 2.048 GB in decimal units. That is a 2.4 percent gap on the same number of bytes. At 1,000 MB the gap is 2.4 percent in the other direction: 0.9766 GiB versus 1.000 GB. The discrepancy grows slowly with size and reaches about 7.4 percent at the terabyte scale, which is why large drive purchases make the convention impossible to ignore.</p>
+
+<h2>Why a 500 GB Drive Shows About 465 GB</h2>
+<p>A drive advertised as 500 GB holds 500,000,000,000 bytes under the decimal convention. If an operating system divides that number by 1,024 three times, it reports 465.66 GiB. Many users interpret the smaller number as missing capacity or a defective product, but the bytes are all there. The same effect turns a 1 TB drive into about 931 GiB and a 256 GB solid-state drive into about 238 GiB.</p>
+<p>Two additional factors can reduce the figure shown in a file manager. Partition tables and EFI or recovery partitions reserve space outside the main user volume, and file systems reserve metadata structures for indexing. On a Windows or macOS system, converting the reported free space from GiB back to decimal GB using this tool lets you check whether the advertised capacity actually arrived.</p>
+
+<h2>MB per Second vs Megabits per Second</h2>
+<p>Internet service providers advertise speed in megabits per second, while download managers show megabytes per second. Because eight bits form one byte, divide the advertised Mbps by eight to get the theoretical maximum in decimal MB/s. A 50 Mbps plan tops out near 6.25 MB/s, a 100 Mbps plan near 12.5 MB/s, and a 1,000 Mbps plan near 125 MB/s. To estimate how long a file takes, multiply the file size in bytes by eight and divide by the connection speed in bits per second.</p>
+<table>
+<tr><th>Connection speed</th><th>Theoretical download rate</th><th>Time for a 1,000 MB file</th><th>Realistic time (90% efficiency)</th></tr>
+<tr><td>25 Mbps</td><td>3.13 MB/s</td><td>5 min 20 sec</td><td>5 min 56 sec</td></tr>
+<tr><td>50 Mbps</td><td>6.25 MB/s</td><td>2 min 40 sec</td><td>2 min 58 sec</td></tr>
+<tr><td>100 Mbps</td><td>12.50 MB/s</td><td>1 min 20 sec</td><td>1 min 29 sec</td></tr>
+<tr><td>300 Mbps</td><td>37.50 MB/s</td><td>27 sec</td><td>30 sec</td></tr>
+<tr><td>1,000 Mbps</td><td>125.00 MB/s</td><td>8 sec</td><td>9 sec</td></tr>
+</table>
+<p>These times treat 1,000 MB as one billion bytes. If a download manager reports the file as 953.67 MiB, it is describing the same transfer using binary units. Network billing and ISP speed tiers are always decimal, so decimal units are the right choice for bandwidth planning even when your file manager uses binary units.</p>
+
+<h2>Practical Storage Planning</h2>
+<p>Conversions become useful when you turn them into capacity budgets. A compressed smartphone photo is commonly 3 to 8 MB, so 1,000 photos occupy roughly 3 to 8 GB. An hour of 1080p video at 10 Mbps produces about 4.5 GB, while 4K video at 35 Mbps produces about 15.75 GB. Modern games often install at 60 to 150 GB each, which means a 1 TB drive holds only a handful of large titles once the operating system and updates are accounted for.</p>
+<p>Cloud storage quotas are quoted in decimal gigabytes or terabytes, and backup tools frequently report the same data set in binary units. When you are close to a plan limit, convert both figures to bytes before deciding whether to delete files or upgrade. Using one consistent base across a spreadsheet prevents small rounding differences from turning into surprise overage fees.</p>
+
+<h2>Common Mistakes When Converting File Sizes</h2>
+<ul>
+<li><strong>Assuming one universal GB.</strong> Always identify whether the source uses 1,000 or 1,024 before comparing two numbers.</li>
+<li><strong>Dividing Mbps by 10 instead of 8.</strong> Eight bits per byte is the correct factor; ten is a rough shortcut that understates transfer speed.</li>
+<li><strong>Mixing decimal gigabytes with binary gigabytes in one budget.</strong> Convert both to bytes first, then express the sum in whichever unit your plan uses.</li>
+<li><strong>Forgetting decimal places on small files.</strong> A 250 MB file is only 0.244 GiB; rounding to 0.2 GB hides a fifth of the size.</li>
+<li><strong>Blaming the drive for a smaller reported capacity.</strong> The 1000-versus-1024 difference is a unit convention, not lost storage.</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>How many MB are in 1 GB, and why do some sources say 1000 and others say 1024?</h3>
+<p>Both answers are used in different contexts. In the decimal SI system used by storage manufacturers and networking, 1 GB is 1,000 MB, because giga means one billion. In the binary system used by many operating systems for file sizes, 1 GiB is 1,024 MiB. Confusion arises because operating systems and websites often label binary gibibytes as GB. This converter lets you pick either base explicitly so you always know which convention produced the number.</p>
+<h3>Why does my 500 GB hard drive show only about 465 GB on my computer?</h3>
+<p>The drive manufacturer advertises 500 GB using decimal gigabytes, or 500,000,000,000 bytes. When an operating system reports that same byte count using binary units, it divides by 1,024 three times, giving about 465.66 GiB. No storage is missing: the difference is purely the divisor. Formatting overhead, recovery partitions and reserved system space can reduce the visible figure by a little more.</p>
+<h3>What is the difference between MiB and MB?</h3>
+<p>The International Electrotechnical Commission introduced binary prefixes in 1998 to remove the ambiguity. One mebibyte, abbreviated MiB, is always 1,048,576 bytes, or 1024 squared. One megabyte, abbreviated MB, strictly means 1,000,000 bytes in the SI system, although many programs still write MB when they mean MiB. If you want an unambiguous result, convert to bytes first and then divide by 1024 squared for MiB or by 1,000,000 for MB.</p>
+<h3>How do I convert an internet speed in Mbps to MB per second?</h3>
+<p>Internet speeds are advertised in megabits per second, where one megabit is one million bits and eight bits make one byte. Divide the Mbps figure by 8 to get decimal MB per second, so a 100 Mbps connection delivers at most 12.5 MB/s, and a 1 Gbps connection delivers at most 125 MB/s. Real transfers run slower because of TCP overhead, latency, server limits and Wi-Fi signal loss, so expect roughly 85 to 95 percent of the theoretical ceiling.</p>
+<h3>When should I use the 1000-based conversion instead of 1024-based?</h3>
+<p>Use decimal 1000-based units when comparing advertised drive capacities, cloud storage quotas, mobile data plans and network transfer rates, because those industries price and specify capacity in powers of ten. Use 1024-based binary units when checking file properties in Windows Explorer, sizing RAM or comparing the reported size of a downloaded file. If a purchase decision or billing threshold is involved, ask the provider which unit they use rather than assuming.</p>
+
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+
+var valEl=document.getElementById('val'),
+    dirEl=document.getElementById('dir'),
+    baseEl=document.getElementById('base'),
+    speedEl=document.getElementById('speed'),
+    calcBtn=document.getElementById('calcBtn'),
+    resOut=document.getElementById('resOut'),
+    resTbl=document.getElementById('resTbl'),
+    cmpTbl=document.getElementById('cmpTbl'),
+    chartTbl=document.getElementById('chartTbl');
+
+function fmt(n,d){
+  if(!isFinite(n)) return '--';
+  var f=Math.pow(10,d==null?6:d);
+  return (Math.round(n*f)/f).toFixed(d==null?6:d);
+}
+function commify(s){
+  var parts=s.split('.');
+  return parts[0].replace(/\B(?=(\d{3})+(?!\d))/g,',')+(parts[1]?'.'+parts[1]:'');
+}
+function num(n,d){ return commify(fmt(n,d)); }
+function readableSec(sec){
+  if(!isFinite(sec)||sec<0) return '--';
+  if(sec<60) return fmt(sec,1)+' seconds';
+  if(sec<3600) return fmt(sec/60,2)+' minutes';
+  if(sec<86400) return fmt(sec/3600,2)+' hours';
+  return fmt(sec/86400,2)+' days';
+}
+function convert(value,dir,base){
+  var step=(base==='binary')?1024:1000;
+  return (dir==='mb-to-gb')?value/step:value*step;
+}
+
+calcBtn.onclick=function(){
+  var v=parseFloat(valEl.value), speed=parseFloat(speedEl.value),
+      dir=dirEl.value, base=baseEl.value;
+  if(isNaN(v)||v<0||isNaN(speed)||speed<=0){
+    resOut.textContent='Enter a non-negative value and a positive download speed';
+    resTbl.innerHTML=''; cmpTbl.innerHTML=''; chartTbl.innerHTML='';
+    return;
+  }
+  var step=(base==='binary')?1024:1000,
+      otherStep=(base==='binary')?1000:1024,
+      bytes=(dir==='mb-to-gb')?v*Math.pow(step,2):v*Math.pow(step,3),
+      out=convert(v,dir,base),
+      outOther=convert(v,dir,base==='binary'?'decimal':'binary'),
+      fromLabel=(dir==='mb-to-gb')?'MB':'GB',
+      toLabel=(dir==='mb-to-gb')?'GB':'MB',
+      iecUnit=(dir==='mb-to-gb')?'GiB':'MiB',
+      iecBytes=Math.pow(1024,(dir==='mb-to-gb')?3:2),
+      iecVal=bytes/iecBytes,
+      siUnit=(dir==='mb-to-gb')?'GB':'MB',
+      siBytes=Math.pow(1000,(dir==='mb-to-gb')?3:2),
+      siVal=bytes/siBytes,
+      downloadSec=bytes*8/(speed*1000000);
+  resOut.innerHTML=num(v,4)+' '+fromLabel+' = <span class="hl" style="font-size:22px">'+num(out,6)+' '+toLabel+'</span> &nbsp;('+(base==='binary'?'binary 1024':'decimal 1000')+')';
+  resTbl.innerHTML='<tr><th>Unit</th><th>Value</th></tr>'
+    +'<tr><td>Conversion basis</td><td>'+(base==='binary'?'Binary: 1 GB = 1,024 MB':'Decimal: 1 GB = 1,000 MB')+'</td></tr>'
+    +'<tr><td>Input</td><td>'+num(v,4)+' '+fromLabel+'</td></tr>'
+    +'<tr><td>Result ('+toLabel+')</td><td>'+num(out,6)+' '+toLabel+'</td></tr>'
+    +'<tr><td>Result with the other convention</td><td>'+num(outOther,6)+' '+toLabel+'</td></tr>'
+    +'<tr><td>Exact bytes</td><td>'+num(bytes,0)+' bytes</td></tr>'
+    +'<tr><td>Binary IEC value ('+iecUnit+')</td><td>'+num(iecVal,6)+' '+iecUnit+'</td></tr>'
+    +'<tr><td>Decimal SI value ('+siUnit+')</td><td>'+num(siVal,6)+' '+siUnit+'</td></tr>'
+    +'<tr><td>At '+num(speed,1)+' Mbps, ideal download time</td><td>'+readableSec(downloadSec)+'</td></tr>'
+    +'<tr><td>Maximum transfer speed at '+num(speed,1)+' Mbps</td><td>'+num(speed/8,2)+' MB/s (decimal)</td></tr>';
+  var samples=[1,10,100,250,500,1024,2048,5000,10000],
+      crows='<tr><th>Input ('+fromLabel+')</th><th>Binary result ('+toLabel+')</th><th>Decimal result ('+toLabel+')</th><th>Difference</th></tr>';
+  samples.forEach(function(s){
+    var b=convert(s,dir,'binary'), d=convert(s,dir,'decimal'),
+        diff=(b-d)/(d||1)*100;
+    crows+='<tr><td>'+num(s,0)+'</td><td>'+num(b,6)+'</td><td>'+num(d,6)+'</td><td>'+(diff>=0?'+':'')+fmt(diff,2)+'%</td></tr>';
+  });
+  cmpTbl.innerHTML=crows;
+  var mbVals=[100,250,500,1000,1024,2000,4096],
+      mrows='<tr><th>MB</th><th>GiB (1024-based)</th><th>GB (1000-based)</th><th>Bytes</th></tr>';
+  mbVals.forEach(function(m){
+    mrows+='<tr><td>'+num(m,0)+'</td><td>'+num(m/1024,4)+'</td><td>'+num(m/1000,4)+'</td><td>'+num(m*1048576,0)+'</td></tr>';
+  });
+  chartTbl.innerHTML=mrows;
+};
+calcBtn.onclick();
+
+</script>
+<script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial Independence Calculator | Find Your FIRE Number and Years to Freedom</title>
+<meta name="description" content="Calculate your FIRE number, savings rate and years to financial independence using the 4% rule, real returns, inflation and Coast FIRE targets.">
+<link rel="canonical" href="https://www.xiake.icu/financial-independence-calculator.html">
+<meta name="keywords" content="financial independence calculator, FIRE calculator, FIRE number calculator, 4 percent rule calculator, coast FIRE calculator, years to financial independence">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+input,select{width:100%;padding:12px;border:1px solid #dde0e7;border-radius:8px;font-size:16px;box-sizing:border-box;}
+button{padding:13px 22px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:16px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+.result-text{font-size:18px;font-weight:600;color:#2563eb;margin-top:16px;line-height:2;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-weight:400;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+.hl{color:#0f9d58;font-weight:600;}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Financial Independence Calculator", "description": "Compute your FIRE number, safe withdrawal rate target, years to financial independence, savings rate and Coast FIRE balance, with inflation-adjusted projections.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://www.xiake.icu/financial-independence-calculator.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a FIRE number and how is it calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Your FIRE number is the invested portfolio balance that can support your annual spending without a paycheck. The quick formula is annual spending divided by your safe withdrawal rate, or 25 times annual spending at a 4% withdrawal rate. If you spend $60,000 a year and use 4%, your FIRE number is $1,500,000. Subtract any reliable pension or rental income from spending first, because that income reduces the amount you must withdraw from investments."}}, {"@type": "Question", "name": "Is the 4% rule still safe for an early retirement?", "acceptedAnswer": {"@type": "Answer", "text": "The 4% rule was built for roughly 30-year retirements using historical US stock and bond data. Someone retiring in their 40s may need 40 to 50 years of withdrawals, so many planners prefer 3.25% to 3.5% for longer horizons. The rule also assumes you withdraw the same inflation-adjusted amount every year. Cutting spending by 10% during a market downturn improves the odds considerably, and the calculator lets you compare several withdrawal rates side by side."}}, {"@type": "Question", "name": "Why does my savings rate matter more than my investment return?", "acceptedAnswer": {"@type": "Answer", "text": "Saving more helps twice: it adds directly to your portfolio and it lowers the annual spending that sets your FIRE number. Going from a 20% to a 40% savings rate can shave well over a decade off your timeline, while pushing returns a couple of percentage points higher mainly helps after your balance has grown large. Returns compound on money you already have, so the contributions you make early in the journey are the lever you control most directly."}}, {"@type": "Question", "name": "What is Coast FIRE and how is it different from full FIRE?", "acceptedAnswer": {"@type": "Answer", "text": "Coast FIRE is the balance you need today so that compound growth alone will carry you to your full FIRE number by a conventional retirement age, with no further contributions. Once you reach that number you can switch to a lower-stress job or work part time to cover current bills, because your existing investments are on track. Full FIRE means your portfolio already covers your living costs today, so paid work becomes entirely optional."}}, {"@type": "Question", "name": "Should I enter nominal or inflation-adjusted returns in this calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Enter the nominal expected annual return before inflation and the expected inflation rate separately. The tool converts them into a real return using the Fisher formula, (1 + nominal return) divided by (1 + inflation) minus 1, then expresses your future balance, contributions and FIRE target in today's purchasing power. For example, a 7% nominal return with 2.5% inflation is a real return of about 4.39%, not 4.5%."}}]}
+</script>
+<meta property="og:title" content="Financial Independence Calculator | Find Your FIRE Number and Years to Freedom">
+<meta property="og:description" content="Calculate your FIRE number, savings rate and years to financial independence using the 4% rule, real returns, inflation and Coast FIRE targets.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/financial-independence-calculator.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Financial Independence Calculator | Find Your FIRE Number and Years to Freedom">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Calculate your FIRE number, savings rate and years to financial independence using the 4% rule, real returns, inflation and Coast FIRE targets.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./retirement-calculator.html">Retirement Calculator</a>
+    <a href="./rule-of-72-calculator.html">Rule of 72 Calculator</a>
+    <a href="./401k-calculator.html">401(k) Calculator</a>
+    <a href="./savings-goal-calculator.html">Savings Goal Calculator</a>
+</div>
+
+<h1>Financial Independence Calculator: Find Your FIRE Number</h1>
+<p>Financial independence means reaching a point where your invested assets can pay for your lifestyle without depending on a salary. It is a number, not a mood: once you know the number, you can measure progress, test how sensitive it is to your spending, and estimate how many years of saving and compounding stand between you and that milestone.</p>
+<p>This calculator estimates your FIRE number from annual spending and a safe withdrawal rate, then projects how long it will take to reach that target given your current portfolio, yearly contributions, expected return and inflation. It also shows a Coast FIRE target and sensitivity tables so you can see which levers actually move your date. Every calculation happens in your browser with no account required.</p>
+<div class="ad-box"></div>
+<div class="tool-card">
+    <div class="input-row">
+        <div class="field"><label for="age">Current age</label>
+            <input type="number" id="age" value="30" min="0" max="100" step="1">
+        </div>
+        <div class="field"><label for="spend">Annual spending in retirement ($)</label>
+            <input type="number" id="spend" value="60000" min="0" step="any">
+        </div>
+        <div class="field"><label for="other">Other permanent income / year ($)</label>
+            <input type="number" id="other" value="0" min="0" step="any" placeholder="Pension, rent">
+        </div>
+    </div>
+    <div class="input-row">
+        <div class="field"><label for="saved">Current invested savings ($)</label>
+            <input type="number" id="saved" value="100000" min="0" step="any">
+        </div>
+        <div class="field"><label for="contrib">Annual contribution ($)</label>
+            <input type="number" id="contrib" value="24000" min="0" step="any">
+        </div>
+        <div class="field"><label for="swr">Safe withdrawal rate (%)</label>
+            <input type="number" id="swr" value="4" min="0.1" max="20" step="0.05">
+        </div>
+    </div>
+    <div class="input-row">
+        <div class="field"><label for="ret">Expected nominal return (%)</label>
+            <input type="number" id="ret" value="7" min="-50" max="100" step="0.1">
+        </div>
+        <div class="field"><label for="infl">Expected inflation rate (%)</label>
+            <input type="number" id="infl" value="2.5" min="-20" max="50" step="0.1">
+        </div>
+    </div>
+    <div class="input-row"><button id="calcBtn">Calculate financial independence</button></div>
+    <div class="result-text" id="resOut">Result:</div>
+    <table id="resTbl"></table>
+    <h3>How the FIRE number changes with withdrawal rate</h3>
+    <table id="swrTbl"></table>
+    <h3>How contribution changes affect your timeline</h3>
+    <table id="contribTbl"></table>
+    <h3>Year-by-year portfolio projection</h3>
+    <table id="projTbl"></table>
+    <p class="note">All figures are shown in today's purchasing power. Contributions are assumed to rise with inflation so their real value stays constant, and returns are converted to a real rate with the Fisher formula. This is a planning estimate, not a guarantee of future investment results.</p>
+</div>
+
+<h2>What Financial Independence Actually Means</h2>
+<p>Financial independence is reached when your annual living expenses can be covered by a sustainable withdrawal from your investments rather than by earned income. People often attach the acronym FIRE, or Financial Independence, Retire Early, to the idea, but the underlying math is useful even if you have no intention of leaving your job. A person who is financially independent can negotiate from strength, take a sabbatical, start a business or reduce hours without fearing a paycheck cliff.</p>
+<p>The single most important distinction is between gross income and spending. A high earner who spends everything they make has a savings rate of zero and a very large FIRE number, because their future lifestyle is expensive. A moderate earner who invests half of their take-home pay both accumulates capital faster and needs a smaller portfolio to sustain a modest life. This is why spending data, not salary data, drives every output on this page.</p>
+
+<h2>How the 4% Rule Sets Your FIRE Number</h2>
+<p>The 4% rule comes from historical simulations of diversified US stock and bond portfolios. It suggests that withdrawing 4% of a retirement portfolio in the first year, then adjusting that dollar amount for inflation each year, had a high probability of lasting about 30 years. Turning the rule around gives the familiar multiple of 25: divide annual spending by 0.04, or multiply it by 25.</p>
+<ul>
+<li><strong>Annual spending funded by portfolio:</strong> expected yearly expenses minus any reliable lifelong income such as a pension or rental profit</li>
+<li><strong>FIRE number:</strong> portfolio spending &divide; safe withdrawal rate</li>
+<li><strong>Real return:</strong> (1 + nominal return) &divide; (1 + inflation) &minus; 1</li>
+<li><strong>Progress:</strong> current invested savings &divide; FIRE number &times; 100</li>
+<li><strong>Years to FIRE:</strong> first year when savings &times; (1 + real return) + annual contribution reaches the FIRE number</li>
+</ul>
+<p>Because the early years of retirement carry the greatest risk, someone planning a very long retirement often chooses a withdrawal rate of 3.25% or 3.5% instead of 4%. That lowers the first year's withdrawal but raises the portfolio required: at 3.5% the multiple is roughly 28.6 times spending rather than 25 times. Use the withdrawal-rate table above to see the trade-off in dollars before settling on an assumption.</p>
+
+<h2>Savings Rate, Compounding and Time to Freedom</h2>
+<p>Years to financial independence are governed far more by the gap between income and spending than by chasing an extra percentage point of return. Starting from zero invested with a 5% real return and a 25-times-spending target, saving 10% of income implies roughly five decades of work, while saving 50% cuts that to about seventeen years. Each percentage point you divert from consumption does double duty: it increases the numerator of your portfolio and decreases the target you are aiming at.</p>
+<table>
+<tr><th>Savings rate</th><th>Approximate years from zero to FI</th><th>What changes</th></tr>
+<tr><td>10%</td><td>52 years</td><td>Target stays high and contributions are small</td></tr>
+<tr><td>20%</td><td>37 years</td><td>Compounding begins to matter noticeably</td></tr>
+<tr><td>30%</td><td>28 years</td><td>Spending falls while capital grows faster</td></tr>
+<tr><td>40%</td><td>22 years</td><td>Both levers work together</td></tr>
+<tr><td>50%</td><td>17 years</td><td>Housing and transport choices usually drive the gap</td></tr>
+<tr><td>60%</td><td>13 years</td><td>Investment returns can dominate contributions later</td></tr>
+</table>
+<p>Returns still matter, especially late in the journey. When your portfolio is twenty times your annual spending, a single year of 7% real growth adds more money than several years of contributions. That is why the most productive period for increasing your savings rate is early, and why protecting an existing portfolio from panic selling becomes more important as the balance grows.</p>
+
+<h2>Worked Example: A $100,000 Starting Portfolio</h2>
+<p>Take a 30-year-old with $100,000 invested, contributing $24,000 a year, planning to spend $60,000 annually in retirement and using a 4% withdrawal rate. The FIRE number is $60,000 &divide; 0.04 = $1,500,000. With a 7% nominal return and 2.5% inflation, the real return is (1.07 &divide; 1.025) &minus; 1 = 4.39%. Compounding $100,000 plus $24,000 a year at 4.39% real reaches $1,500,000 in about 27 years, around age 57.</p>
+<p>Now suppose the same person decides to use a 3.5% withdrawal rate for a longer early retirement. The target rises to $60,000 &divide; 0.035 = $1,714,286, adding roughly three more years. Alternatively, keeping the 4% assumption but adding $12,000 a year to contributions pulls the date forward by about five years. Comparing those two scenarios shows why contribution rate is usually the more reliable lever: you control it directly, while future market returns are not yours to choose.</p>
+<p>Taxes and healthcare deserve their own line in any real plan. Taxable brokerage withdrawals, Roth conversion ladders and capital gains all affect how much gross withdrawal is needed to net $60,000 of spending. Health insurance before Medicare age can easily cost $6,000 to $18,000 a year for a family in the United States, and that number should be included in the spending input rather than treated as an afterthought.</p>
+
+<h2>Coast FIRE, Lean FIRE and Partial Independence</h2>
+<p>Not every path ends in a full stop from paid work. <strong>Coast FIRE</strong> is the milestone where your existing portfolio is large enough to grow into your full FIRE number by a target age without another dollar of contribution. Using the example above, a 30-year-old aiming for $1,500,000 by age 65 needs roughly $333,000 invested today at a 4.39% real return. Reaching that balance lets you step down to work that covers current expenses rather than saving for the future.</p>
+<p><strong>Lean FIRE</strong> means adopting a deliberately low annual budget, which shrinks the required portfolio. <strong>Fat FIRE</strong> means funding a generous lifestyle that may include travel, private healthcare or support at home, which raises the target substantially. <strong>Barista FIRE</strong> or semi-retirement combines a smaller portfolio with part-time earnings that cover part of the gap. Because this calculator accepts any annual spending and other-income figure, you can model all of these variants without changing tools.</p>
+
+<h2>Common Mistakes in FIRE Planning</h2>
+<ul>
+<li><strong>Using pre-tax income as the spending input.</strong> Base your FIRE number on actual out-of-pocket expenses, including insurance, taxes and irregular costs such as car repairs.</li>
+<li><strong>Ignoring sequence-of-returns risk.</strong> A market crash in the first few years after leaving work hurts far more than the same crash later, because withdrawals force you to sell depressed assets.</li>
+<li><strong>Mixing nominal and real numbers.</strong> Enter a nominal return and an inflation rate, not a real return plus inflation, or you will double-count the adjustment.</li>
+<li><strong>Counting employer match or illiquid home equity as portfolio savings.</strong> Only invested assets you can draw on without selling your primary residence belong in the current savings field.</li>
+<li><strong>Treating a straight-line projection as a forecast.</strong> Real markets are volatile; use the projection as a benchmark and recheck it annually as your income, spending and balances change.</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>What is a FIRE number and how is it calculated?</h3>
+<p>Your FIRE number is the invested portfolio balance that can support your annual spending without a paycheck. The quick formula is annual spending divided by your safe withdrawal rate, or 25 times annual spending at a 4% withdrawal rate. If you spend $60,000 a year and use 4%, your FIRE number is $1,500,000. Subtract any reliable pension or rental income from spending first, because that income reduces the amount you must withdraw from investments.</p>
+<h3>Is the 4% rule still safe for an early retirement?</h3>
+<p>The 4% rule was built for roughly 30-year retirements using historical US stock and bond data. Someone retiring in their 40s may need 40 to 50 years of withdrawals, so many planners prefer 3.25% to 3.5% for longer horizons. The rule also assumes you withdraw the same inflation-adjusted amount every year. Cutting spending by 10% during a market downturn improves the odds considerably, and the calculator lets you compare several withdrawal rates side by side.</p>
+<h3>Why does my savings rate matter more than my investment return?</h3>
+<p>Saving more helps twice: it adds directly to your portfolio and it lowers the annual spending that sets your FIRE number. Going from a 20% to a 40% savings rate can shave well over a decade off your timeline, while pushing returns a couple of percentage points higher mainly helps after your balance has grown large. Returns compound on money you already have, so the contributions you make early in the journey are the lever you control most directly.</p>
+<h3>What is Coast FIRE and how is it different from full FIRE?</h3>
+<p>Coast FIRE is the balance you need today so that compound growth alone will carry you to your full FIRE number by a conventional retirement age, with no further contributions. Once you reach that number you can switch to a lower-stress job or work part time to cover current bills, because your existing investments are on track. Full FIRE means your portfolio already covers your living costs today, so paid work becomes entirely optional.</p>
+<h3>Should I enter nominal or inflation-adjusted returns in this calculator?</h3>
+<p>Enter the nominal expected annual return before inflation and the expected inflation rate separately. The tool converts them into a real return using the Fisher formula, (1 + nominal return) divided by (1 + inflation) minus 1, then expresses your future balance, contributions and FIRE target in today's purchasing power. For example, a 7% nominal return with 2.5% inflation is a real return of about 4.39%, not 4.5%.</p>
+
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+
+var ageEl=document.getElementById('age'),
+    spendEl=document.getElementById('spend'),
+    savedEl=document.getElementById('saved'),
+    contribEl=document.getElementById('contrib'),
+    swrEl=document.getElementById('swr'),
+    retEl=document.getElementById('ret'),
+    inflEl=document.getElementById('infl'),
+    otherEl=document.getElementById('other'),
+    calcBtn=document.getElementById('calcBtn'),
+    resOut=document.getElementById('resOut'),
+    resTbl=document.getElementById('resTbl'),
+    swrTbl=document.getElementById('swrTbl'),
+    contribTbl=document.getElementById('contribTbl'),
+    projTbl=document.getElementById('projTbl');
+
+function fmt(n,d){
+  var f=Math.pow(10,d);
+  return (Math.round(n*f)/f).toFixed(d);
+}
+function money(n,d){
+  var s=fmt(n,d==null?0:d), parts=s.split('.'), dec=parts[1]?' '+parts[1]:'';
+  return '$'+parts[0].replace(/\B(?=(\d{3})+(?!\d))/g,',')+dec;
+}
+function realRate(nominal,inflation){
+  return (1+nominal/100)/(1+inflation/100)-1;
+}
+function yearsToTarget(start,contrib,rate,target){
+  var bal=start;
+  if(bal>=target) return 0;
+  if(contrib<=0 && rate<=0) return null;
+  for(var yr=1;yr<=80;yr++){
+    bal=bal*(1+rate)+contrib;
+    if(bal>=target) return yr;
+  }
+  return null;
+}
+function projection(start,contrib,rate,years){
+  var bal=start, rows=[];
+  for(var yr=1;yr<=years;yr++){
+    bal=bal*(1+rate)+contrib;
+    if(yr%5===0 || yr===years) rows.push({year:yr,balance:bal});
+  }
+  return rows;
+}
+
+calcBtn.onclick=function(){
+  var age=parseFloat(ageEl.value),
+      spend=parseFloat(spendEl.value),
+      saved=parseFloat(savedEl.value),
+      contrib=parseFloat(contribEl.value),
+      swr=parseFloat(swrEl.value),
+      ret=parseFloat(retEl.value),
+      infl=parseFloat(inflEl.value),
+      other=parseFloat(otherEl.value);
+  if([age,spend,saved,contrib,swr,ret,infl,other].some(isNaN)||spend<0||saved<0||contrib<0||swr<=0||swr>20||ret<-50||ret>100||infl<-20||infl>50||other<0||age<0||age>100){
+    resOut.textContent='Enter valid numbers (withdrawal rate above 0 and up to 20%)';
+    resTbl.innerHTML=''; swrTbl.innerHTML=''; contribTbl.innerHTML=''; projTbl.innerHTML='';
+    return;
+  }
+  var r=realRate(ret,infl),
+      netSpend=Math.max(0,spend-other),
+      target=netSpend/(swr/100),
+      progress=target>0?Math.min(100,saved/target*100):100,
+      yrs=yearsToTarget(saved,contrib,r,target),
+      coastAge=Math.max(0,65-age),
+      coast=target/Math.pow(1+r,coastAge),
+      savingsRate=spend+contrib>0?contrib/(spend+contrib)*100:0;
+  resOut.innerHTML='Your FIRE number is <span class="hl" style="font-size:22px">'+money(target,0)+'</span> &nbsp;('+(yrs===null?'not reached within 80 years':yrs+' years, at age '+Math.round(age+yrs))+')';
+  resTbl.innerHTML='<tr><th>Metric</th><th>Value</th></tr>'
+    +'<tr><th colspan="2">Your plan in today\'s dollars</th></tr>'
+    +'<tr><td>Annual retirement spending</td><td>'+money(spend,0)+'</td></tr>'
+    +'<tr><td>Other permanent annual income</td><td>'+money(other,0)+'</td></tr>'
+    +'<tr><td>Spending funded by portfolio</td><td>'+money(netSpend,0)+'</td></tr>'
+    +'<tr><td>Safe withdrawal rate</td><td>'+fmt(swr,2)+'%</td></tr>'
+    +'<tr><td>FIRE number ('+fmt(100/swr,2)+'x spending)</td><td>'+money(target,0)+'</td></tr>'
+    +'<tr><td>Current invested savings</td><td>'+money(saved,0)+'</td></tr>'
+    +'<tr><td>Progress toward FIRE</td><td>'+fmt(progress,1)+'%</td></tr>'
+    +'<tr><td>Nominal return / inflation</td><td>'+fmt(ret,2)+'% / '+fmt(infl,2)+'%</td></tr>'
+    +'<tr><td>Real annual return after inflation</td><td>'+fmt(r*100,2)+'%</td></tr>'
+    +'<tr><td>Annual contribution</td><td>'+money(contrib,0)+'</td></tr>'
+    +'<tr><td>Estimated savings rate (of spending + saving)</td><td>'+fmt(savingsRate,1)+'%</td></tr>'
+    +'<tr><td>Years to reach FIRE</td><td>'+(yrs===null?'Over 80':yrs)+'</td></tr>'
+    +'<tr><td>Age at FIRE</td><td>'+(yrs===null?'--':Math.round(age+yrs))+'</td></tr>'
+    +'<tr><td>Coast FIRE number at age '+Math.round(age)+' (for FIRE by 65)</td><td>'+money(coast,0)+'</td></tr>';
+  var rates=[3,3.25,3.5,4,4.5,5], srows='<tr><th>Withdrawal rate</th><th>Spending multiple</th><th>FIRE number</th><th>Annual withdrawal</th></tr>';
+  rates.forEach(function(w){
+    srows+='<tr><td>'+fmt(w,2)+'%</td><td>'+fmt(100/w,2)+'x</td><td>'+money(netSpend/(w/100),0)+'</td><td>'+money(netSpend,0)+'</td></tr>';
+  });
+  swrTbl.innerHTML=srows;
+  var mults=[0,0.5,1,1.5,2], crows='<tr><th>Annual contribution scenario</th><th>Yearly amount</th><th>Years to FIRE</th><th>Age at FIRE</th></tr>';
+  mults.forEach(function(m){
+    var yrs2=yearsToTarget(saved,contrib*m,r,target);
+    crows+='<tr><td>'+(m===0?'Stop contributing':m===1?'Current plan':(m<1?'-'+Math.round((1-m)*100)+'%':'+'+Math.round((m-1)*100)+'%'))+'</td>'
+      +'<td>'+money(contrib*m,0)+'</td><td>'+(yrs2===null?'Over 80':yrs2)+'</td>'
+      +'<td>'+(yrs2===null?'--':Math.round(age+yrs2))+'</td></tr>';
+  });
+  contribTbl.innerHTML=crows;
+  var horizon=yrs===null?40:Math.min(yrs,40),
+      rows=projection(saved,contrib,r,horizon),
+      prows='<tr><th>Year from now</th><th>Age</th><th>Projected portfolio (today\'s dollars)</th><th>Percent of FIRE number</th></tr>';
+  prows+='<tr><td>0</td><td>'+Math.round(age)+'</td><td>'+money(saved,0)+'</td><td>'+fmt(target>0?saved/target*100:100,1)+'%</td></tr>';
+  rows.forEach(function(row){
+    prows+='<tr><td>'+row.year+'</td><td>'+Math.round(age+row.year)+'</td><td>'+money(row.balance,0)+'</td><td>'+fmt(target>0?row.balance/target*100:100,1)+'%</td></tr>';
+  });
+  projTbl.innerHTML=prows;
+};
+calcBtn.click();
+
+</script>
+<script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>

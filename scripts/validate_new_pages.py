@@ -7,7 +7,7 @@ import sys
 from bs4 import BeautifulSoup
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-NEW_PAGES = ['property-tax-calculator.html', 'color-contrast-checker.html']
+NEW_PAGES = ['financial-independence-calculator.html', 'mb-to-gb-converter.html']
 AD_SCRIPT = 'https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"'
 PRICKLY = 'pricklyassociation.com'
 
