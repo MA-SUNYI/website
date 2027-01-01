@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice Generator | Create a Free Printable Invoice Online</title>
+<meta name="description" content="Create a professional, print-ready invoice in your browser with line items, tax, discounts and payment terms. Free invoice generator with no signup and no data upload.">
+<link rel="canonical" href="https://www.xiake.icu/invoice-generator.html">
+<meta name="keywords" content="invoice generator, free invoice maker, printable invoice template, online invoice creator, invoice calculator, small business invoice">
+<meta name="referrer" content="no-referrer">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,sans-serif;}
+body{max-width:920px;margin:0 auto;padding:22px;background:#f6f8fc;color:#333;}
+.nav{margin-bottom:32px;}
+.nav a{color:#2363e0;text-decoration:none;margin-right:16px;font-size:16px;}
+.nav a:hover{text-decoration:underline;}
+h1{font-size:27px;margin:18px 0;color:#111;}
+h2{font-size:21px;margin:28px 0 10px;color:#222;}
+h3{font-size:17px;margin:18px 0 6px;color:#1a2b4a;}
+p{font-size:16px;line-height:1.7;margin:10px 0;color:#444;}
+.tool-card{background:#ffffff;padding:26px;border-radius:13px;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin:24px 0;}
+.input-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;align-items:flex-end;}
+label{font-size:14px;color:#555;display:block;margin-bottom:4px;}
+.field{flex:1 1 190px;}
+.field-sm{flex:0 1 120px;}
+input,select,textarea{width:100%;padding:11px;border:1px solid #dde0e7;border-radius:8px;font-size:15px;box-sizing:border-box;background:#fff;color:#222;}
+textarea{min-height:62px;resize:vertical;}
+button{padding:12px 20px;background:#2563eb;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:15px;white-space:nowrap;}
+button:hover{background:#1d5bcc;}
+button.secondary{background:#eef2fb;color:#1d4ed8;border:1px solid #d5e0f7;}
+button.secondary:hover{background:#e0e9fc;}
+button.danger{background:#fee2e2;color:#b91c1c;padding:8px 12px;}
+button.danger:hover{background:#fecaca;}
+.section-title{font-size:15px;font-weight:600;color:#1d4ed8;margin:18px 0 8px;}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;color:#333;}
+th,td{padding:9px 8px;border-bottom:1px solid #e6e9f0;text-align:right;}
+th:first-child,td:first-child{text-align:left;}
+th{background:#eef2fb;color:#1d4ed8;font-weight:600;}
+ul{padding-left:22px;margin:14px 0;}
+li{margin:8px 0;line-height:1.6;}
+.note{font-size:14px;color:#666;background:#f1f5fd;border-left:3px solid #2563eb;padding:10px 14px;margin:14px 0;}
+.ad-box{width:100%;min-height:105px;margin:26px auto;border-radius:9px;text-align:center;overflow:hidden;}
+.hl{color:#0f9d58;font-weight:600;}
+.summary-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:9px;padding:14px 18px;margin-top:16px;}
+.summary-line{display:flex;justify-content:space-between;padding:5px 0;font-size:15px;}
+.summary-line.total{font-size:19px;font-weight:700;color:#1d4ed8;border-top:2px solid #dbe4f5;margin-top:8px;padding-top:10px;}
+#preview{background:#fff;border:1px solid #dde3ee;border-radius:8px;padding:26px;margin-top:22px;}
+#preview h2{margin:0 0 4px;font-size:24px;color:#111;}
+#preview .meta{font-size:14px;color:#666;margin-bottom:18px;}
+.parties{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:20px;}
+.party{flex:1 1 240px;font-size:14px;line-height:1.6;color:#444;}
+.party strong{display:block;color:#111;font-size:15px;margin-bottom:4px;}
+#preview table{margin-top:0;}
+#preview td,#preview th{text-align:right;}
+#preview td:first-child,#preview th:first-child{text-align:left;}
+.totals{width:260px;margin-left:auto;margin-top:14px;}
+.totals td{padding:5px 8px;border:none;text-align:right;}
+.totals tr.grand td{font-size:17px;font-weight:700;color:#111;border-top:2px solid #111;}
+.preview-notes{font-size:13px;color:#555;margin-top:18px;line-height:1.6;white-space:pre-line;}
+@media print{
+  body{background:#fff;max-width:none;padding:0;}
+  .nav,h1,#builder,.ad-box,.no-print{display:none !important;}
+  #preview{border:none;padding:0;margin:0;}
+  .tool-card{box-shadow:none;padding:0;margin:0;background:#fff;}
+}
+</style>
+<script src="https://quge5.com/88/tag.min.js" data-zone="245739" async data-cfasync="false"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Invoice Generator", "description": "Create a free, print-ready invoice in your browser with editable line items, discounts, tax, payment terms and a live printable preview.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://www.xiake.icu/invoice-generator.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use this invoice generator without creating an account or uploading client data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every calculation and the printable preview run entirely in your browser. Your client names, addresses, line items and prices are never sent to a server, stored in a database or linked to an account, so the tool is suitable for confidential client pricing."}}, {"@type": "Question", "name": "Should sales tax be calculated before or after a discount on an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "In most jurisdictions a percentage discount reduces the taxable selling price first, and tax is applied to the discounted amount. For example, a $1,000 subtotal with a 10 percent discount becomes $900, and 8 percent tax is $72, giving $972 total. Check local tax rules for manufacturer rebates or coupons, which some regions treat differently."}}, {"@type": "Question", "name": "What is the difference between an invoice and a receipt?", "acceptedAnswer": {"@type": "Answer", "text": "An invoice is a request for payment sent before or at the time money is due, describing what was sold and when to pay. A receipt confirms that payment has already been received and is usually issued afterward. Sending both, with the invoice number referenced on the receipt, makes bookkeeping and payment disputes much easier to resolve."}}, {"@type": "Question", "name": "How should I number invoices for multiple clients or monthly retainers?", "acceptedAnswer": {"@type": "Answer", "text": "Use one continuous sequence across all clients, such as INV-2027-001, INV-2027-002, so every bill has a single unique identifier. For recurring retainers, give each month its own invoice number and state the covered service period in the notes field. Never reuse a number, even if an invoice is cancelled, because payment references and accounting records may already point to it."}}, {"@type": "Question", "name": "Can I save the finished invoice as a PDF or send it by email?", "acceptedAnswer": {"@type": "Answer", "text": "Click Print / Save as PDF and choose Save as PDF in your browser print dialog. A print stylesheet hides the form, navigation and ad spaces so only the clean invoice appears on the page. Save the PDF file and attach it to your email, or print a paper copy for clients who prefer one."}}]}
+</script>
+<meta property="og:title" content="Invoice Generator | Create a Free Printable Invoice Online">
+<meta property="og:description" content="Create a professional, print-ready invoice in your browser with line items, tax, discounts and payment terms. Free invoice generator with no signup and no data upload.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.xiake.icu/invoice-generator.html">
+<meta property="og:site_name" content="xiake.icu">
+<meta property="og:image" content="https://www.xiake.icu/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Invoice Generator | Create a Free Printable Invoice Online">
+<meta name="twitter:image" content="https://www.xiake.icu/og-default.png">
+<meta name="twitter:description" content="Create a professional, print-ready invoice in your browser with line items, tax, discounts and payment terms. Free invoice generator with no signup and no data upload.">
+</head>
+<body>
+<div class="nav">
+    <a href="./index.html">Home</a>
+    <a href="./sales-tax-calculator.html">Sales Tax Calculator</a>
+    <a href="./discount-calculator.html">Discount Calculator</a>
+    <a href="./unit-price-calculator.html">Unit Price Calculator</a>
+    <a href="./paycheck-calculator.html">Paycheck Calculator</a>
+</div>
+
+<h1>Free Invoice Generator: Build and Print a Professional Invoice</h1>
+<p>Sending an invoice is the moment a completed job turns into cash, yet many freelancers and small business owners still assemble invoices by hand in a word processor. A misplaced column, a forgotten tax line or an unclear due date can delay payment by weeks. This invoice generator removes the busywork: fill in your business details, add line items, choose a tax rate and discount, and get a clean, print-ready document immediately.</p>
+<p>Everything is calculated and rendered locally in your browser. Nothing you type is uploaded, stored on a server or tied to an account, so you can prepare invoices for clients without sharing sensitive pricing or contact information with a third party. Use the Print button to save a PDF through your browser's print dialog or print a paper copy for in-person handoff.</p>
+<div class="ad-box"></div>
+<div class="tool-card" id="builder">
+    <h2>Create Your Invoice</h2>
+    <div class="section-title">Invoice details</div>
+    <div class="input-row">
+        <div class="field"><label for="invNum">Invoice number</label><input id="invNum" value="INV-2027-001"></div>
+        <div class="field"><label for="issueDate">Issue date</label><input id="issueDate" type="date" value="2027-01-02"></div>
+        <div class="field"><label for="dueDate">Due date</label><input id="dueDate" type="date" value="2027-02-01"></div>
+        <div class="field-sm"><label for="currency">Currency</label><select id="currency">
+            <option value="$">USD ($)</option><option value="€">EUR (€)</option><option value="£">GBP (£)</option>
+            <option value="CA$">CAD (CA$)</option><option value="A$">AUD (A$)</option><option value="¥">JPY (¥)</option>
+            <option value="₹">INR (₹)</option><option value="CHF ">CHF</option>
+        </select></div>
+    </div>
+    <div class="section-title">From and bill to</div>
+    <div class="input-row">
+        <div class="field"><label for="fromName">Your business or name</label><input id="fromName" value="Northstar Design Studio"></div>
+        <div class="field"><label for="fromContact">Your address and email</label><textarea id="fromContact">124 Market Street, Suite 300
+billing@northstar-design.example</textarea></div>
+    </div>
+    <div class="input-row">
+        <div class="field"><label for="toName">Client name</label><input id="toName" value="Acme Retail Group"></div>
+        <div class="field"><label for="toContact">Client address and email</label><textarea id="toContact">88 Harbor Avenue
+accounts@acme-retail.example</textarea></div>
+    </div>
+    <div class="section-title">Line items</div>
+    <div id="itemRows"></div>
+    <div class="input-row" style="margin-top:10px;">
+        <button type="button" class="secondary" id="addRow">+ Add line item</button>
+    </div>
+    <div class="input-row" style="margin-top:16px;">
+        <div class="field-sm"><label for="discount">Discount (%)</label><input id="discount" type="number" value="0" min="0" max="100" step="any"></div>
+        <div class="field-sm"><label for="taxRate">Tax rate (%)</label><input id="taxRate" type="number" value="8.5" min="0" step="any"></div>
+        <div class="field"><label for="notes">Payment terms and notes</label><textarea id="notes">Payment due within 30 days. Please reference the invoice number with your remittance.</textarea></div>
+    </div>
+    <div class="summary-box" id="summary"></div>
+    <div class="input-row" style="margin-top:16px;">
+        <button type="button" id="printBtn">Print / Save as PDF</button>
+        <button type="button" class="secondary" id="resetBtn">Reset sample</button>
+    </div>
+    <div id="preview"></div>
+    <p class="note">This tool creates a plain business invoice layout, not a legally prescribed tax document. Check your local tax and invoicing regulations, and confirm sales tax registration, VAT numbers or required disclosure language before sending.</p>
+</div>
+
+<h2>Why an Invoice Beats an Informal Payment Request</h2>
+<p>A text message asking for payment may work once for a small favor, but a proper invoice creates a shared record of what was delivered, how much it cost and when payment is expected. Accounts payable departments at larger companies often refuse to process a payment without a numbered invoice, and a consistent document makes your own bookkeeping far easier when tax season arrives.</p>
+<p>Using a generator also keeps formatting consistent from client to client. Instead of copying last month's file and hoping you deleted the old line items, you enter each job fresh and the totals, discount and tax are recalculated from the numbers you supply. That reduces the arithmetic slips that lead to awkward correction emails.</p>
+
+<h2>What Every Invoice Should Include</h2>
+<p>Most business invoices share a core set of fields. A unique invoice number lets both sides match the document to a bank transfer. Issue and due dates define the payment window. Your legal business name and contact details identify the seller, while the client's billing contact ensures the document reaches the right desk. A line-by-line description, quantity, unit price and line total explain exactly what is being charged.</p>
+<ul>
+<li><strong>Unique invoice number:</strong> sequential, dated or job-based, but never reused for two different bills.</li>
+<li><strong>Issue date and due date:</strong> state both explicitly instead of relying on vague phrases such as "due on receipt".</li>
+<li><strong>Seller and buyer details:</strong> legal names, billing addresses and an email or phone number for questions.</li>
+<li><strong>Itemized services or goods:</strong> clear descriptions with quantities and unit prices so the client can approve each line.</li>
+<li><strong>Subtotal, discount, tax and total:</strong> show the arithmetic trail, including the tax rate applied.</li>
+<li><strong>Payment instructions:</strong> bank details, payment link or accepted methods, plus any late-fee policy.</li>
+</ul>
+<p>Adding a short note about payment terms at the bottom prevents confusion. If you offer an early payment discount or charge interest on overdue balances, spell out the percentage and the cutoff date in that note rather than assuming the client knows your policy.</p>
+
+<h2>How Invoice Totals Are Calculated</h2>
+<p>The math follows a fixed order. Multiply each line's quantity by its unit price to get the line total, then add every line together to get the subtotal. Apply any percentage discount to the subtotal, and apply the tax rate to the discounted amount. Add the tax to the discounted subtotal to reach the amount due.</p>
+<ul>
+<li><strong>Line total:</strong> quantity &times; unit price</li>
+<li><strong>Subtotal:</strong> sum of all line totals</li>
+<li><strong>Discount amount:</strong> subtotal &times; discount rate &divide; 100</li>
+<li><strong>Taxable amount:</strong> subtotal &minus; discount amount</li>
+<li><strong>Tax amount:</strong> taxable amount &times; tax rate &divide; 100</li>
+<li><strong>Total due:</strong> taxable amount + tax amount</li>
+</ul>
+<p>For example, suppose a project has two lines: 12 hours of design at $85 per hour ($1,020) and a $240 licensing fee, giving a subtotal of $1,260. A 5 percent loyalty discount removes $63, leaving $1,197. An 8.5 percent sales tax on that discounted figure adds $101.75, for a final total of $1,298.75. Notice that the tax is calculated after the discount; applying tax to the pre-discount subtotal would overcharge the client.</p>
+
+<h2>Choosing Invoice Numbering and Payment Terms</h2>
+<p>A simple sequential scheme such as INV-2027-001 is easy to audit and impossible to confuse with an estimate if you reserve a separate prefix for quotes. Some businesses include the client abbreviation or the month, but any scheme works as long as numbers are never skipped carelessly or issued twice. Keep a running log so you can look up an invoice quickly when a client asks about a payment.</p>
+<table>
+<tr><th>Common term</th><th>What it means</th><th>Typical use</th></tr>
+<tr><td>Due on receipt</td><td>Payment expected immediately</td><td>Small one-off jobs and new clients</td></tr>
+<tr><td>Net 15</td><td>Payment due 15 days after issue</td><td>Freelance projects and retainers</td></tr>
+<tr><td>Net 30</td><td>Payment due 30 days after issue</td><td>Standard business-to-business billing</td></tr>
+<tr><td>Net 60</td><td>Payment due 60 days after issue</td><td>Large corporate accounts</td></tr>
+<tr><td>2/10 Net 30</td><td>2 percent discount if paid within 10 days, otherwise due in 30</td><td>Encouraging early cash flow</td></tr>
+</table>
+<p>Shorter terms improve cash flow but can irritate clients whose own approval cycle takes three weeks. Net 30 is the most widely accepted default for business customers. Whatever you choose, put the exact calendar due date on the invoice so there is no need to count days from the issue date.</p>
+
+<h2>Practical Tips for Cleaner Invoices</h2>
+<p>Write descriptions that a person outside your company can understand. "Website redesign, phase two: homepage and checkout templates" is far better than "Phase 2 dev work". Specific descriptions speed up approval and reduce the back-and-forth that stalls payment. If you bill hourly, include a brief breakdown of the work covered rather than a bare number of hours.</p>
+<p>Keep a separate record of what was paid, on what date and through which channel. When a client pays partially, issue a credit note or a new invoice for the remaining balance instead of silently editing an already sent document. For recurring retainers, use a consistent invoice number sequence and clearly label the service period so the client's accounting team can reconcile each month.</p>
+<p>Before sending, review three details: the recipient's email, the total amount and the due date. A single wrong digit in an account number or a misspelled legal business name can hold up a payment longer than any formatting issue. Because this generator updates the preview live, you can visually check the finished document before printing or saving it as a PDF.</p>
+
+<h2>Common Invoice Mistakes to Avoid</h2>
+<ul>
+<li><strong>Omitting an invoice number or reusing one:</strong> duplicate numbers make payment matching nearly impossible.</li>
+<li><strong>Billing tax on the pre-discount subtotal:</strong> apply discounts first, then calculate tax on the reduced amount.</li>
+<li><strong>Leaving payment instructions off the page:</strong> clients should not have to email you to learn how to pay.</li>
+<li><strong>Using vague line descriptions:</strong> generic labels invite questions and slow down approval.</li>
+<li><strong>Forgetting to state the currency:</strong> always show the currency symbol or code, especially with international clients.</li>
+<li><strong>Sending without a due date:</strong> an open-ended invoice tends to sit at the bottom of the queue.</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>Can I use this invoice generator without creating an account or uploading client data?</h3>
+<p>Yes. Every calculation and the printable preview run entirely in your browser. Your client names, addresses, line items and prices are never sent to a server, stored in a database or linked to an account, so the tool is suitable for confidential client pricing.</p>
+<h3>Should sales tax be calculated before or after a discount on an invoice?</h3>
+<p>In most jurisdictions a percentage discount reduces the taxable selling price first, and tax is applied to the discounted amount. For example, a $1,000 subtotal with a 10 percent discount becomes $900, and 8 percent tax is $72, giving $972 total. Check local tax rules for manufacturer rebates or coupons, which some regions treat differently.</p>
+<h3>What is the difference between an invoice and a receipt?</h3>
+<p>An invoice is a request for payment sent before or at the time money is due, describing what was sold and when to pay. A receipt confirms that payment has already been received and is usually issued afterward. Sending both, with the invoice number referenced on the receipt, makes bookkeeping and payment disputes much easier to resolve.</p>
+<h3>How should I number invoices for multiple clients or monthly retainers?</h3>
+<p>Use one continuous sequence across all clients, such as INV-2027-001, INV-2027-002, so every bill has a single unique identifier. For recurring retainers, give each month its own invoice number and state the covered service period in the notes field. Never reuse a number, even if an invoice is cancelled, because payment references and accounting records may already point to it.</p>
+<h3>Can I save the finished invoice as a PDF or send it by email?</h3>
+<p>Click Print / Save as PDF and choose Save as PDF in your browser print dialog. A print stylesheet hides the form, navigation and ad spaces so only the clean invoice appears on the page. Save the PDF file and attach it to your email, or print a paper copy for clients who prefer one.</p>
+<div class="ad-box" style="margin-top:42px;"></div>
+
+<script>
+var invNum=document.getElementById('invNum'),
+    issueDate=document.getElementById('issueDate'),
+    dueDate=document.getElementById('dueDate'),
+    currency=document.getElementById('currency'),
+    fromName=document.getElementById('fromName'),
+    fromContact=document.getElementById('fromContact'),
+    toName=document.getElementById('toName'),
+    toContact=document.getElementById('toContact'),
+    discountEl=document.getElementById('discount'),
+    taxRateEl=document.getElementById('taxRate'),
+    notes=document.getElementById('notes'),
+    itemRows=document.getElementById('itemRows'),
+    summary=document.getElementById('summary'),
+    preview=document.getElementById('preview');
+
+var sampleItems=[
+  {desc:'Website redesign, phase two',qty:12,price:85},
+  {desc:'Custom icon set and brand assets',qty:1,price:240}
+];
+var items=[];
+
+function esc(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function n2(v){
+  // half-up rounding at 2 decimals, avoiding binary float drift such as 101.745 -> 101.74
+  return (Math.round((v + 1e-9)*100)/100).toFixed(2);
+}
+function money(v){
+  var sym=currency.value;
+  var s=n2(v).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+  return sym+s;
+}
+function readInputs(){
+  items=[];
+  var rows=itemRows.querySelectorAll('.line-item');
+  for(var i=0;i<rows.length;i++){
+    var r=rows[i];
+    items.push({
+      desc:r.querySelector('.li-desc').value,
+      qty:parseFloat(r.querySelector('.li-qty').value)||0,
+      price:parseFloat(r.querySelector('.li-price').value)||0
+    });
+  }
+}
+function addRow(item){
+  var d=document.createElement('div');
+  d.className='input-row line-item';
+  d.innerHTML='<div class="field"><label>Description</label><input class="li-desc" type="text" placeholder="Service or product"></div>'
+    +'<div class="field-sm"><label>Qty / hours</label><input class="li-qty" type="number" min="0" step="any" value="'+(item?item.qty:1)+'"></div>'
+    +'<div class="field-sm"><label>Unit price</label><input class="li-price" type="number" min="0" step="any" value="'+(item?item.price:0)+'"></div>'
+    +'<button type="button" class="danger remove-row" title="Remove row">Remove</button>';
+  if(item) d.querySelector('.li-desc').value=item.desc;
+  itemRows.appendChild(d);
+}
+function calc(){
+  readInputs();
+  var subtotal=0;
+  items.forEach(function(it){ subtotal+=it.qty*it.price; });
+  var disc=Math.min(100,Math.max(0,parseFloat(discountEl.value)||0));
+  var tax=Math.max(0,parseFloat(taxRateEl.value)||0);
+  var discountAmt=subtotal*disc/100;
+  var taxable=subtotal-discountAmt;
+  var taxAmt=taxable*tax/100;
+  var total=taxable+taxAmt;
+  return {subtotal:subtotal,discPct:disc,discountAmt:discountAmt,taxable:taxable,taxPct:tax,taxAmt:taxAmt,total:total};
+}
+function render(){
+  var c=calc();
+  summary.innerHTML='<div class="summary-line"><span>Subtotal</span><span>'+money(c.subtotal)+'</span></div>'
+    +'<div class="summary-line"><span>Discount ('+n2(c.discPct)+'%)</span><span>&minus;'+money(c.discountAmt)+'</span></div>'
+    +'<div class="summary-line"><span>Taxable amount</span><span>'+money(c.taxable)+'</span></div>'
+    +'<div class="summary-line"><span>Tax ('+n2(c.taxPct)+'%)</span><span>'+money(c.taxAmt)+'</span></div>'
+    +'<div class="summary-line total"><span>Amount due</span><span class="hl">'+money(c.total)+'</span></div>';
+  var rows='';
+  items.forEach(function(it){
+    rows+='<tr><td>'+esc(it.desc||'—')+'</td><td>'+n2(it.qty)+'</td><td>'+money(it.price)+'</td><td>'+money(it.qty*it.price)+'</td></tr>';
+  });
+  var totals='<tr><td>Subtotal</td><td>'+money(c.subtotal)+'</td></tr>';
+  if(c.discountAmt>0) totals+='<tr><td>Discount ('+n2(c.discPct)+'%)</td><td>&minus;'+money(c.discountAmt)+'</td></tr>';
+  totals+='<tr><td>Tax ('+n2(c.taxPct)+'%)</td><td>'+money(c.taxAmt)+'</td></tr>'
+    +'<tr class="grand"><td>Total due</td><td>'+money(c.total)+'</td></tr>';
+  preview.innerHTML='<h2>INVOICE</h2>'
+    +'<div class="meta">Invoice #: '+esc(invNum.value)+' &nbsp;|&nbsp; Issued: '+esc(issueDate.value)+' &nbsp;|&nbsp; Due: '+esc(dueDate.value)+'</div>'
+    +'<div class="parties">'
+    +'<div class="party"><strong>FROM</strong>'+esc(fromName.value)+'<br>'+esc(fromContact.value).replace(/\n/g,'<br>')+'</div>'
+    +'<div class="party"><strong>BILL TO</strong>'+esc(toName.value)+'<br>'+esc(toContact.value).replace(/\n/g,'<br>')+'</div>'
+    +'</div>'
+    +'<table><tr><th>Description</th><th>Qty</th><th>Unit price</th><th>Amount</th></tr>'+rows+'</table>'
+    +'<table class="totals">'+totals+'</table>'
+    +'<div class="preview-notes">'+esc(notes.value)+'</div>';
+}
+itemRows.addEventListener('click',function(e){
+  if(e.target.classList.contains('remove-row')){
+    e.target.closest('.line-item').remove();
+    render();
+  }
+});
+itemRows.addEventListener('input',render);
+document.getElementById('addRow').addEventListener('click',function(){ addRow(); render(); });
+document.getElementById('printBtn').addEventListener('click',function(){ window.print(); });
+document.getElementById('resetBtn').addEventListener('click',function(){
+  invNum.value='INV-2027-001'; issueDate.value='2027-01-02'; dueDate.value='2027-02-01';
+  currency.value='$'; fromName.value='Northstar Design Studio';
+  fromContact.value='124 Market Street, Suite 300\nbilling@northstar-design.example';
+  toName.value='Acme Retail Group'; toContact.value='88 Harbor Avenue\naccounts@acme-retail.example';
+  discountEl.value='0'; taxRateEl.value='8.5';
+  notes.value='Payment due within 30 days. Please reference the invoice number with your remittance.';
+  itemRows.innerHTML=''; sampleItems.forEach(addRow); render();
+});
+[invNum,issueDate,dueDate,currency,fromName,fromContact,toName,toContact,discountEl,taxRateEl,notes]
+  .forEach(function(el){ el.addEventListener('input',render); el.addEventListener('change',render); });
+
+document.getElementById('resetBtn').click();
+</script>
+<script>
+(function(jwl){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = jwl || {};
+s.src = "\/\/pricklyassociation.com\/b.XwVdsndNGNlV0FYkW\/cJ\/Se\/mT9iugZoUflRk\/PqTfcoxzMoD\/Yy2YMIjkUYt\/N-zuEkwcNvjgYuyNOrQJ";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body>
+</html>
